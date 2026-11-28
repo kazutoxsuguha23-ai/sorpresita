@@ -15,7 +15,15 @@
     video(b) { if (b.embed) { const f = el("iframe", "video"); f.src = safeUrl(b.embed); f.title = b.title || "Vídeo"; f.allowFullscreen = true; f.loading = "lazy"; return f; }
       const v = el("video", "video"); v.controls = true; v.preload = "metadata"; v.src = b.src; return v; },
     audio(b) { const w = el("div"); if (b.message) w.append(el("p", "msg", b.message));
-      const a = el("audio"); a.controls = true; a.preload = "none"; a.src = b.src; a.style.width = "100%"; w.append(a); return w; },
+      const a = el("audio"); a.controls = true; a.preload = "none"; a.src = b.src; a.style.width = "100%"; w.append(a);
+      // Volumen de 0 a 1 (por casilla: audioVolume / volume; general: CONFIG.audioVolume)
+      const vol = b.volume !== undefined ? b.volume : (A.CONFIG.audioVolume !== undefined ? A.CONFIG.audioVolume : 1);
+      a.volume = Math.min(1, Math.max(0, Number(vol) || 0));
+      // Se reproduce sola al abrir la casilla (pulsar la ventana cuenta como gesto del usuario).
+      // Se puede ajustar por casilla con autoplay:false / audioAutoplay:false, o en general con CONFIG.autoplayAudio.
+      const auto = b.autoplay !== undefined ? b.autoplay : (A.CONFIG.autoplayAudio !== false);
+      if (auto) a.play().catch(() => { /* el navegador lo bloqueó: queda el botón de play */ });
+      return w; },
     link(b) { const w = el("div"); if (b.message) w.append(el("p", "msg", b.message));
       const a = el("a", "btn", b.buttonText || "Abrir enlace"); a.href = safeUrl(b.url); a.target = "_blank"; a.rel = "noopener noreferrer"; w.append(a); return w; }
   };
@@ -29,7 +37,7 @@
       if (d.image) blocks.push({ type: "image", src: d.image, alt: d.imageAlt, caption: d.imageCaption });
       if (d.videoEmbed) blocks.push({ type: "video", embed: d.videoEmbed });
       else if (d.video) blocks.push({ type: "video", src: d.video });
-      if (d.audio) blocks.push({ type: "audio", src: d.audio, message: d.audioMessage });
+      if (d.audio) blocks.push({ type: "audio", src: d.audio, message: d.audioMessage, autoplay: d.audioAutoplay, volume: d.audioVolume });
     }
     blocks.forEach(b => { const r = renderers[b.type]; if (r) container.append(r(Object.assign({ title: dayData.title }, b))); else console.warn("Tipo desconocido:", b.type); });
   }

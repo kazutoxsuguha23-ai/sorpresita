@@ -63,3 +63,9 @@ A cualquier día, además de su texto o foto, añade `video` y/o `audio` (se mue
   audio: "assets/audio/dia4.mp3" }        // música que solo suena al abrir esta casilla
 ```
 Para un vídeo de YouTube usa `videoEmbed: "https://www.youtube.com/embed/ID"`. También puedes añadir `image: "assets/images/foto.jpg", imageAlt: "..."`. Al cerrar la casilla, el audio y el vídeo se paran.
+
+## Que el audio suene solo al abrir la casilla
+Por defecto (`autoplayAudio: true` en `js/config.js`) el audio de una casilla empieza solo al abrirla. Si algún día quieres que haya que darle al play: `audioAutoplay: false` en ese día. Si el navegador lo bloquea (a veces pasa en el móvil), queda el reproductor con su botón de play.
+
+## Volumen del audio de una casilla
+`audioVolume: 0.5` en ese día (de 0 a 1). El general está en `audioVolume` de `config.js`.

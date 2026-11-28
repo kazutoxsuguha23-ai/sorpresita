@@ -75,7 +75,10 @@ Advent.CONFIG = {
    { day: 1, type: "custom",  title: "...", blocks: [ {type:"text", message:".."}, {type:"image", src:"..", alt:".."}, {type:"audio", src:".."}, {type:"link", url:"..", buttonText:".."} ] }
    =========================================================== */
 Advent.DAYS = [
-  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "Holi mi vida, feliz 1 de diciembre, ya en nada Navidad... ¿Quien iba a decir que aquel 27 de Agosto de 2026 Kingdom Hearts me traería al amor de mi vida? Si lo piensas bien es muy romántico ¿no? Nuestro juego favorito nos juntó en la vida, y ahora miranos, no te puedo querer más porque es imposible y explotaría de amor jsjsjs. Así que decidí hacerte un calendario de adviento personalizado con cositas nuestras, ya que vi un tiktok al cual diste repost y pusiste QUE BONITOOOOOO🥺 así que dije, ¿COMO NO SE ME HA OCURRIDO ANTES? Mi mujer se merece todo lo mejor del mundo, te mereces lo mejor cielo, asi que espero que te guste y nos vemos mañana con más...", extra: "PD. Aprovecho para recordarte una vez más que te amo con locura <3" },
+  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "Holi mi vida, feliz 1 de diciembre, ya en nada Navidad... ¿Quien iba a decir que aquel 27 de Agosto de 2026 Kingdom Hearts me traería al amor de mi vida? Si lo piensas bien es muy romántico ¿no? Nuestro juego favorito nos juntó en la vida, y ahora miranos, no te puedo querer más porque es imposible y explotaría de amor jsjsjs. Así que decidí hacerte un calendario de adviento personalizado con cositas nuestras, ya que vi un tiktok al cual diste repost y pusiste QUE BONITOOOOOO🥺 así que dije, ¿COMO NO SE ME HA OCURRIDO ANTES? Mi mujer se merece todo lo mejor del mundo, te mereces lo mejor cielo, asi que espero que te guste y nos vemos mañana con más...", extra: "PD. Aprovecho para recordarte una vez más que te amo con locura <3" 
+     , image: "assets/images/dia1.jpg"
+   , audio: "assets/audio/dia1.mp3"
+  },
   { day: 2, type: "link", title: "Una idea para hoy", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 2", url: "https://example.com", buttonText: "Descubrir" }, // INSERTAR AQUÍ EL ENLACE
   { day: 3, type: "custom", title: "Sorpresa combinada", blocks: [
       { type: "text", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 3" },

@@ -6,9 +6,9 @@ const Advent = (globalThis.Advent = globalThis.Advent || {});
 Advent.CONFIG = {
   // --- Textos generales ---
   name: "Calendario de Adviento",
-  title: "Veinticuatro pequeñas luces",          // INSERTAR AQUÍ EL TÍTULO
-  subtitle: "Una sorpresa cada día hasta Navidad",
-  welcome: "Hecho con cariño, para ti.",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
+  title: "Calendario de Adviento",          // INSERTAR AQUÍ EL TÍTULO
+  subtitle: "Una sorpresita cada día hasta Navidad🥰",
+  welcome: "Hecho con cariño, para el amor de mi vida....",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
   showCountdown: true,
 
   // --- MENSAJES AL PULSAR UNA VENTANA BLOQUEADA (sale uno al azar) ---

@@ -6,25 +6,25 @@ const Advent = (globalThis.Advent = globalThis.Advent || {});
 Advent.CONFIG = {
   // --- Textos generales ---
   name: "Calendario de Adviento",
-  title: "Calendario de Adviento",          // INSERTAR AQUÍ EL TÍTULO
-  subtitle: "Una sorpresita cada día hasta Navidad🥰",
-  welcome: "Hecho con cariño, para el amor de mi vida....",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
+  title: "Veinticuatro pequeñas luces",          // INSERTAR AQUÍ EL TÍTULO
+  subtitle: "Una sorpresa cada día hasta Navidad",
+  welcome: "Hecho con cariño, para ti.",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
   showCountdown: true,
 
   // --- MENSAJES AL PULSAR UNA VENTANA BLOQUEADA (sale uno al azar) ---
   // INSERTAR AQUÍ TUS MENSAJES: añade, borra o cambia líneas. Cada una va entre comillas y termina en coma.
   lockedMessages: [
-    "Sabía que harías eso... debes esperar cielo 💗",
-    "Todavía no es el día. Paciencia 😏",
-    "¡Eh! Esa ventana no se abre hasta su día 😠",
-    "Qué impaciente... soy malo lo se... perdón 🥺",
-    "Buen intento, pero aún no 😑"
+    "Sabía que harías eso... debes esperar.",
+    "Todavía no es el día. Paciencia.",
+    "¡Eh! Esa ventana no se abre hasta su día.",
+    "Qué impaciente... vuelve cuando toque.",
+    "Buen intento, pero aún no."
   ],
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
   testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
-  testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
+  testDate: "2026-12-10",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
 
@@ -53,7 +53,7 @@ Advent.CONFIG = {
   // Música de fondo: suena en toda la página (con botón ♪ para silenciarla) y se pausa sola
   // mientras suena un audio o vídeo dentro de una casilla.
   // 1) Copia tu canción a assets/audio/   2) Pon enabled en true   3) Escribe su ruta en src
-  music: { enabled: true, src: "assets/audio/fondo.mp3", volume: 0.045 }   // volume: de 0 (nada) a 1 (máximo)
+  music: { enabled: false, src: "assets/audio/ambiente.mp3", volume: 0.4 }   // volume: de 0 (nada) a 1 (máximo)
 };
 
 /* ===========================================================
@@ -75,9 +75,7 @@ Advent.CONFIG = {
    { day: 1, type: "custom",  title: "...", blocks: [ {type:"text", message:".."}, {type:"image", src:"..", alt:".."}, {type:"audio", src:".."}, {type:"link", url:"..", buttonText:".."} ] }
    =========================================================== */
 Advent.DAYS = [
-  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "Holi mi vida, feliz 1 de diciembre, ya en nada Navidad... ¿Quien iba a decir que aquel 27 de Agosto de 2026 Kingdom Hearts me traería al amor de mi vida? Si lo piensas bien es muy romántico ¿no? Nuestro juego favorito nos juntó en la vida, y ahora miranos, no te puedo querer más porque es imposible y explotaría de amor jsjsjs. Así que decidí hacerte un calendario de adviento personalizado con cositas nuestras, ya que vi un tiktok al cual diste repost y pusiste "QUE BONITOOOOOO🥺" así que dije, COMO NO SE ME HA OCURRIDO ANTES? Mi mujer se merece todo lo mejor del mundo, te mereces lo mejor cielo, asi que espero que te guste y nos vemos mañana con más...", extra: "PD. Aprovecho para recordarte una vez más que te amo con locura <3" 
-    
-  },
+  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "// INSERTAR AQUÍ EL TEXTO PERSONALIZADO DEL DÍA 1", extra: "Hoy enciendes la primera luz." },
   { day: 2, type: "link", title: "Una idea para hoy", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 2", url: "https://example.com", buttonText: "Descubrir" }, // INSERTAR AQUÍ EL ENLACE
   { day: 3, type: "custom", title: "Sorpresa combinada", blocks: [
       { type: "text", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 3" },

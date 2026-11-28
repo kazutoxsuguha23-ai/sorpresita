@@ -14,10 +14,10 @@ Advent.CONFIG = {
   // --- MENSAJES AL PULSAR UNA VENTANA BLOQUEADA (sale uno al azar) ---
   // INSERTAR AQUÍ TUS MENSAJES: añade, borra o cambia líneas. Cada una va entre comillas y termina en coma.
   lockedMessages: [
-    "Sabía que harías eso... debes esperar.",
+    "Sabía que harías eso... debes esperar cielo.",
     "Todavía no es el día. Paciencia.",
     "¡Eh! Esa ventana no se abre hasta su día.",
-    "Qué impaciente... vuelve cuando toque.",
+    "Qué impaciente... soy malo lo se... perdón.",
     "Buen intento, pero aún no."
   ],
 

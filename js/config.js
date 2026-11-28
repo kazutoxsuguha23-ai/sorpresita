@@ -6,19 +6,19 @@ const Advent = (globalThis.Advent = globalThis.Advent || {});
 Advent.CONFIG = {
   // --- Textos generales ---
   name: "Calendario de Adviento",
-  title: "Veinticuatro pequeñas luces",          // INSERTAR AQUÍ EL TÍTULO
-  subtitle: "Una sorpresa cada día hasta Navidad",
-  welcome: "Hecho con cariño, para ti.",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
+  title: "Calendario de Adviento",          // INSERTAR AQUÍ EL TÍTULO
+  subtitle: "Una sorpresita cada día hasta Navidad🥰",
+  welcome: "Hecho con cariño, para el amor de mi vida....",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
   showCountdown: true,
 
   // --- MENSAJES AL PULSAR UNA VENTANA BLOQUEADA (sale uno al azar) ---
   // INSERTAR AQUÍ TUS MENSAJES: añade, borra o cambia líneas. Cada una va entre comillas y termina en coma.
   lockedMessages: [
-    "Sabía que harías eso... debes esperar.",
-    "Todavía no es el día. Paciencia.",
-    "¡Eh! Esa ventana no se abre hasta su día.",
-    "Qué impaciente... vuelve cuando toque.",
-    "Buen intento, pero aún no."
+    "Sabía que harías eso... debes esperar cielo 💗",
+    "Todavía no es el día. Paciencia 😏",
+    "¡Eh! Esa ventana no se abre hasta su día 😠",
+    "Qué impaciente... soy malo lo se... perdón 🥺",
+    "Buen intento, pero aún no 😑"
   ],
 
   // --- Fechas ---
@@ -53,7 +53,7 @@ Advent.CONFIG = {
   // Música de fondo: suena en toda la página (con botón ♪ para silenciarla) y se pausa sola
   // mientras suena un audio o vídeo dentro de una casilla.
   // 1) Copia tu canción a assets/audio/   2) Pon enabled en true   3) Escribe su ruta en src
-  music: { enabled: false, src: "assets/audio/ambiente.mp3", volume: 0.4 }   // volume: de 0 (nada) a 1 (máximo)
+  music: { enabled: false, src: "assets/audio/fondo.mp3", volume: 0.4 }   // volume: de 0 (nada) a 1 (máximo)
 };
 
 /* ===========================================================

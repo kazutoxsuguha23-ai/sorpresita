@@ -53,7 +53,7 @@ Advent.CONFIG = {
   // Música de fondo: suena en toda la página (con botón ♪ para silenciarla) y se pausa sola
   // mientras suena un audio o vídeo dentro de una casilla.
   // 1) Copia tu canción a assets/audio/   2) Pon enabled en true   3) Escribe su ruta en src
-  music: { enabled: false, src: "assets/audio/fondo.mp3", volume: 0.4 }   // volume: de 0 (nada) a 1 (máximo)
+  music: { enabled: true, src: "assets/audio/fondo.mp3", volume: 0.045 }   // volume: de 0 (nada) a 1 (máximo)
 };
 
 /* ===========================================================

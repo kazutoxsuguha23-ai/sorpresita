@@ -1,0 +1,111 @@
+/* ===========================================================
+   CONFIGURACIÓN Y CONTENIDO — ÚNICO ARCHIVO QUE NECESITAS EDITAR
+   =========================================================== */
+const Advent = (globalThis.Advent = globalThis.Advent || {});
+
+Advent.CONFIG = {
+  // --- Textos generales ---
+  name: "Calendario de Adviento",
+  title: "Veinticuatro pequeñas luces",          // INSERTAR AQUÍ EL TÍTULO
+  subtitle: "Una sorpresa cada día hasta Navidad",
+  welcome: "Hecho con cariño, para ti.",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
+  showCountdown: true,
+
+  // --- MENSAJES AL PULSAR UNA VENTANA BLOQUEADA (sale uno al azar) ---
+  // INSERTAR AQUÍ TUS MENSAJES: añade, borra o cambia líneas. Cada una va entre comillas y termina en coma.
+  lockedMessages: [
+    "Sabía que harías eso... debes esperar.",
+    "Todavía no es el día. Paciencia.",
+    "¡Eh! Esa ventana no se abre hasta su día.",
+    "Qué impaciente... vuelve cuando toque.",
+    "Buen intento, pero aún no."
+  ],
+
+  // --- Fechas ---
+  year: 2026,                // Año del calendario
+  testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
+  testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
+                             // En modo pruebas también vale index.html?fecha=2026-12-05
+  timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
+
+  // --- Colores ---
+  colors: {
+    bgTop: "#0d2b24", bgBottom: "#07130f",
+    gold: "#e8c36a", cranberry: "#a3243b", cream: "#f6ecd6", ink: "#10201b"
+  },
+  backgroundImage: "",       // Ej.: "assets/backgrounds/fondo.jpg" (vacío = solo degradado)
+
+  // --- Escena navideña (casita con humo, muñeco de nieve, Papá Noel) ---
+  scene: { enabled: true, santa: true, santaSeconds: 28 },  // santaSeconds: lo que tarda en cruzar la pantalla
+
+  // --- Animaciones (todo centralizado aquí) ---
+  animation: {
+    pressMs: 160,            // pulsación inicial
+    openMs: 900,             // duración de apertura de la puerta
+    contentDelayMs: 650,     // cuándo aparece el contenido (desde el inicio de la apertura)
+    easing: "cubic-bezier(.2,.8,.2,1)",
+    doorAngleDeg: 112,       // ángulo de apertura
+    sparkles: true, sparkleCount: 18,
+    snow: true, snowCount: 38, snowSpeed: 1   // snowSpeed: 0.5 lento, 2 rápido
+  },
+
+  // --- Música de ambiente (opcional) ---
+  // Música de fondo: suena en toda la página (con botón ♪ para silenciarla) y se pausa sola
+  // mientras suena un audio o vídeo dentro de una casilla.
+  // 1) Copia tu canción a assets/audio/   2) Pon enabled en true   3) Escribe su ruta en src
+  music: { enabled: true, src: "assets/audio/fondo.mp3", volume: 0.045 }   // volume: de 0 (nada) a 1 (máximo)
+};
+
+/* ===========================================================
+   CONTENIDO DE LOS 24 DÍAS
+   Tipos: "text" | "image" | "gallery" | "video" | "audio" | "link" | "custom"
+
+   EJEMPLOS (cópialos sobre cualquier día):
+   { day: 1, type: "text",    title: "...", message: "...", extra: "..." }
+   { day: 1, type: "image",   title: "...", src: "assets/images/foto.jpg", alt: "Descripción", caption: "Pie de foto" }
+   { day: 1, type: "gallery", title: "...", images: [ {src:"assets/images/a.jpg", alt:"..", caption:".."}, {src:"assets/images/b.jpg", alt:".."} ] }
+   { day: 1, type: "video",   title: "...", src: "assets/videos/video.mp4" }          // MP4 local
+   { day: 1, type: "video",   title: "...", embed: "https://www.youtube.com/embed/ID" } // enlace externo
+   { day: 1, type: "audio",   title: "...", src: "assets/audio/cancion.mp3", message: "..." }
+   { day: 1, type: "link",    title: "...", message: "...", url: "https://...", buttonText: "Abrir" }
+   // VÍDEO O MÚSICA EXTRA EN CUALQUIER CASILLA (se muestran debajo del texto/foto):
+   { day: 1, type: "text",    title: "...", message: "...", video: "assets/videos/video.mp4" }          // texto + vídeo debajo
+   { day: 1, type: "text",    title: "...", message: "...", videoEmbed: "https://www.youtube.com/embed/ID" }
+   { day: 1, type: "image",   title: "...", src: "assets/images/foto.jpg", alt: "..", audio: "assets/audio/cancion.mp3" }  // foto + música solo en esta casilla
+   { day: 1, type: "custom",  title: "...", blocks: [ {type:"text", message:".."}, {type:"image", src:"..", alt:".."}, {type:"audio", src:".."}, {type:"link", url:"..", buttonText:".."} ] }
+   =========================================================== */
+Advent.DAYS = [
+  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "// INSERTAR AQUÍ EL TEXTO PERSONALIZADO DEL DÍA 1", extra: "Hoy enciendes la primera luz." },
+  { day: 2, type: "link", title: "Una idea para hoy", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 2", url: "https://example.com", buttonText: "Descubrir" }, // INSERTAR AQUÍ EL ENLACE
+  { day: 3, type: "custom", title: "Sorpresa combinada", blocks: [
+      { type: "text", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 3" },
+      // { type: "image", src: "assets/images/dia3.jpg", alt: "Descripción", caption: "Pie de foto" },  // INSERTAR AQUÍ LA RUTA DE LA FOTOGRAFÍA
+      // { type: "audio", src: "assets/audio/dia3.mp3" },                                                 // INSERTAR AQUÍ EL ARCHIVO DE AUDIO
+      { type: "link", url: "https://example.com", buttonText: "Ver más" } ] },
+  { day: 4, type: "text", title: "Día 4", message: "Texto del día 4."
+    // , video: "assets/videos/dia4.mp4"      // ← quita las // del principio para poner un vídeo debajo del texto
+    // , audio: "assets/audio/dia4.mp3"       // ← quita las // para una música que solo suena en esta casilla
+  },
+  { day: 5, type: "text", title: "Día 5", message: "Texto del día 5." },
+  { day: 6, type: "text", title: "Día 6", message: "Texto del día 6." },
+  { day: 7, type: "text", title: "Día 7", message: "Texto del día 7." },
+  { day: 8, type: "text", title: "Día 8", message: "Texto del día 8." },
+  { day: 9, type: "text", title: "Día 9", message: "Texto del día 9." },
+  { day: 10, type: "text", title: "Día 10", message: "Texto del día 10." },
+  { day: 11, type: "text", title: "Día 11", message: "Texto del día 11." },
+  { day: 12, type: "text", title: "Día 12", message: "Texto del día 12." },
+  { day: 13, type: "text", title: "Día 13", message: "Texto del día 13." },
+  { day: 14, type: "text", title: "Día 14", message: "Texto del día 14." },
+  { day: 15, type: "text", title: "Día 15", message: "Texto del día 15." },
+  { day: 16, type: "text", title: "Día 16", message: "Texto del día 16." },
+  { day: 17, type: "text", title: "Día 17", message: "Texto del día 17." },
+  { day: 18, type: "text", title: "Día 18", message: "Texto del día 18." },
+  { day: 19, type: "text", title: "Día 19", message: "Texto del día 19." },
+  { day: 20, type: "text", title: "Día 20", message: "Texto del día 20." },
+  { day: 21, type: "text", title: "Día 21", message: "Texto del día 21." },
+  { day: 22, type: "text", title: "Día 22", message: "Texto del día 22." },
+  { day: 23, type: "text", title: "Día 23", message: "Texto del día 23." },
+  { day: 24, type: "text", title: "Nochebuena", message: "Texto del día 24." },
+  // DÍA 25: la ventana grande del centro
+  { day: 25, type: "text", title: "¡Feliz Navidad!", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 25", extra: "Gracias por abrir todas las ventanas." }
+];

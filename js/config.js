@@ -23,8 +23,8 @@ Advent.CONFIG = {
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
-  testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
-  testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
+  testMode: true,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
+  testDate: "2026-12-1",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
 

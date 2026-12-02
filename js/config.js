@@ -106,11 +106,18 @@ Advent.DAYS = [
       { type: "audio", src: "assets/audio/dia2.mp3", audioVolume: 0.1 }
   
 ] }, // INSERTAR AQUÍ EL ENLACE
-  { day: 3, type: "custom", title: "Sorpresa combinada", blocks: [
-      { type: "text", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 3" },
+  { day: 3, type: "custom", title: "Mi punto...", blocks: [
+      { type: "text", message: "Holi holii cielo, bienvenida un día mas a tu calendario de adviento personalizado, hoy día 3 toca un poquito mas de texto lo siento 😔. Que sepas que mientras estoy haciendo esto se me está haciendo complicado el tener que dosificar las cosas y no poner mucho, porque quiero decirte tanto y todo, que se me hace complicado repartirlo jasjsjs, pero bueno imagino que para ti se te hace más difícil aún el tener que esperar un día entero para seguir leyendo porque te conozco jiji, pero se siente habrá que aguantar 😝. Bueno ahora ya si, hoy quería contarte como fue aquel 27 y aquellos primeros mensajes que tuvimos desde mi punto de vista, y es que como bien te acordarás nosotros nos conocimos estando yo de viaje ese 27 de agosto, yo estaba en Edimburgo y de repente una noche en la habitación de donde me quedaba, replanteándome la vida, decidiste escribirme y la verdad que te lo agradezco un montón y no me arrepiento de nada haberte respondido a ese tweet, a partir de ahí seguimos hablando casi todo el tiempo, por no decir todo, que hasta el punto que iba mirando el móvil todo el rato mientras iba por la calle, cuando comía, etc, incluso hubo un punto que me dijeron en reiteradas ocasiones que me dejase un rato el movil. ¿Mi respuesta? Emm no gracias, quiero seguir hablando. Y tu cuñao, UY UY, CON QUIEN HABLAS? QUIEN ES MERY??? JJAJAJAJAS. En dos días me contaste un montón de cosas sobre ti, y yo sobre mi y encima te preocupabas ya por mi de que estuviera bien, que no me pasase nada, etc. No sé, nunca había conectado con nadie tan rápido, quería seguir hablando contigo, me levantaba y te escribía o tenía mensaje tuyo, me hacía  mucha ilusión todo, y a los 2 días creo ya tenía tu numero jsjsj, que por cierto, ¿te acuerdas como te agregué? LA MÁS GUAPA QUE HINATA, y a día de hoy lo sigo pensando, ¿o cuando te envié la fotito de aquel paisaje y te dije UNA VISTA BONITA PARA UNA PERSONITA BONITA 😊? AJAJSJSAJSAJ. En fin cielo, no me arrepiento de nada, ese día me cambiaste la vida que lo sepas... Perdón por la chapa y nos vemos mañana con mas... Te amo mucho y gracias por todo cariño 💗💜"},
+      { type: "gallery", images: [
+        {src: "assets/images/dia3_1.jpeg", caption: "Como te agregué la primera vez, y algunos mensajitos tuyos que tengo destacados... <3"},
+        {src: "assets/images/dia3_2.jpeg", caption: "Una vista bonita para una personita bonita 😊"}
+      ]},
+      { type: "audio", src: "assets/audio/dia3.mp3", audioVolume: 0.1}
+      // { type: "video", src: "assets/videos/chi.mp4", videoCaption: "Un mensaje..." },
       // { type: "image", src: "assets/images/dia3.jpg", alt: "Descripción", caption: "Pie de foto" },  // INSERTAR AQUÍ LA RUTA DE LA FOTOGRAFÍA
       // { type: "audio", src: "assets/audio/dia3.mp3" },                                                 // INSERTAR AQUÍ EL ARCHIVO DE AUDIO
-      { type: "link", url: "https://example.com", buttonText: "Ver más" } ] },
+      // { type: "link", url: "https://example.com", buttonText: "Ver más" } 
+    ] },
   { day: 4, type: "text", title: "Día 4", message: "Texto del día 4."
     // , video: "assets/videos/dia4.mp4"      // ← quita las // del principio para poner un vídeo debajo del texto
     // , audio: "assets/audio/dia4.mp3"       // ← quita las // para una música que solo suena en esta casilla

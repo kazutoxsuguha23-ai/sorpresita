@@ -18,7 +18,15 @@
       i.onerror = () => fig.replaceChildren(el("p", "extra", "No se encuentra la imagen: " + b.src)); fig.append(i);
       if (b.caption) fig.append(el("figcaption", "", b.caption)); return fig; },
     gallery(b) { const g = el("div", "gallery"); (b.images || []).forEach(x => g.append(renderers.image(x))); return g; },
-    video(b) { if (b.embed) { const f = el("iframe", "video"); f.src = safeUrl(b.embed); f.title = b.title || "Vídeo"; f.allowFullscreen = true; f.loading = "lazy"; return f; }
+    video(b) {   // con pie de vídeo si hay caption (o videoCaption)
+      const media = renderers._video(b), cap = b.caption !== undefined ? b.caption : b.videoCaption;
+      if (!cap) return media;
+      const fig = el("figure"); fig.append(media, el("figcaption", "", cap)); return fig; },
+    _video(b) { if (b.embed) { const f = el("iframe", "video"); f.src = safeUrl(b.embed); f.title = b.title || "Vídeo"; f.allowFullscreen = true; f.loading = "lazy";
+      // YouTube exige que la página envíe su dirección (Referer); sin esto, o abriendo el archivo con doble clic, da el error 153
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      return f; }
       const v = el("video", "video"); v.controls = true; v.preload = "metadata"; v.src = b.src; return v; },
     audio(b) { const w = el("div"); if (b.message) w.append(el("p", "msg", b.message));
       const a = el("audio"); a.controls = true; a.preload = "none"; a.src = b.src; a.style.width = "100%"; w.append(a);
@@ -43,8 +51,8 @@
     if (dayData.type !== "custom") {   // extras opcionales en cualquier día: image, video / videoEmbed, audio
       const d = dayData;
       if (d.image) blocks.push({ type: "image", src: d.image, alt: d.imageAlt, caption: d.imageCaption });
-      if (d.videoEmbed) blocks.push({ type: "video", embed: d.videoEmbed });
-      else if (d.video) blocks.push({ type: "video", src: d.video });
+      if (d.videoEmbed) blocks.push({ type: "video", embed: d.videoEmbed, caption: d.videoCaption });
+      else if (d.video) blocks.push({ type: "video", src: d.video, caption: d.videoCaption });
       if (d.audio) blocks.push({ type: "audio", src: d.audio, message: d.audioMessage, autoplay: d.audioAutoplay, volume: d.audioVolume });
     }
     blocks.forEach(b => { const r = renderers[b.type]; if (r) container.append(r(Object.assign({ title: dayData.title }, b))); else console.warn("Tipo desconocido:", b.type); });

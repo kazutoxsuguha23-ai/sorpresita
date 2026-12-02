@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario de Adviento</title>
+<link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true">
+  <div class="moon"></div>
+  <div class="santa"><div class="bob">
+    <svg viewBox="0 0 230 72" width="210" height="66" xmlns="http://www.w3.org/2000/svg">
+      <defs><g id="deer">
+        <ellipse cx="30" cy="42" rx="15" ry="7" fill="#8a5a2b"/><circle cx="47" cy="33" r="5.5" fill="#8a5a2b"/><circle cx="52" cy="34" r="2" fill="#e5334d"/>
+        <path d="M45 28l-3-9m3 9l4-8M42 19l-3-1m7 2l3-2" stroke="#d9b36a" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        <path d="M20 47l-4 12m9-12l-2 12m12-12l3 12m6-14l5 10" stroke="#6b431c" stroke-width="2" stroke-linecap="round"/></g></defs>
+      <use href="#deer" transform="translate(158 0)"/><use href="#deer" transform="translate(116 4)"/>
+      <path d="M98 44L152 45M162 39L188 37" stroke="#e8c36a" stroke-width="1.2" fill="none"/>
+      <g transform="translate(-96 0)"><path d="M100 60q42 7 92-5q9-3 6-12" stroke="#e8c36a" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M106 40h70q10 0 7 12q-4 6-16 6h-50q-12 0-11-18z" fill="#a3243b"/><path d="M106 40h70" stroke="#e8c36a" stroke-width="2"/>
+      <ellipse cx="124" cy="33" rx="9" ry="9" fill="#8a5a2b"/>
+      <rect x="140" y="28" width="22" height="14" rx="6" fill="#d63a52"/><circle cx="151" cy="22" r="6.5" fill="#f6d3b0"/>
+      <path d="M144 20q7-14 16-2z" fill="#d63a52"/><circle cx="161" cy="17" r="2.5" fill="#fff"/><path d="M145 23q6 9 12 0z" fill="#fff"/></g></svg>
+  </div></div>
+</div>
+<div id="ambient" aria-hidden="true"></div>
+<div id="test-banner" hidden></div>
+<header class="hero">
+  <h1 id="title"></h1>
+  <p id="subtitle"></p>
+  <p id="welcome"></p>
+  <p id="countdown" aria-live="polite"></p>
+</header>
+<main>
+  <ol id="calendar" class="calendar" aria-label="Calendario de Adviento"></ol>
+  <p class="help">Cada día se desbloquea en su fecha. Pulsa una ventana iluminada para abrirla; las anteriores siguen disponibles.</p>
+</main>
+<footer><button id="reset" type="button" class="ghost">Reiniciar progreso</button></footer>
+<section id="scene" aria-hidden="true">
+<svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+  <path d="M-2500 190H0q180-70 380-20t380-25q130-25 240 20H3500V420H-2500z" fill="#c9dbe4"/>
+  <g fill="#14402f"><path d="M70 205l28-70 28 70z"/><path d="M82 160l16-40 16 40z" transform="translate(0 4)"/><path d="M900 200l24-62 24 62z"/><path d="M850 215l20-50 20 50z"/></g>
+  <g fill="#fff"><path d="M84 148l14-14 14 14q-14 6-28 0z"/><path d="M905 150l19-12 19 12q-19 7-38 0z"/></g>
+  <path d="M-2500 240H0q160-60 360-25t390-5q140 20 250-10H3500V420H-2500z" fill="#eef5f8"/>
+  <g transform="translate(640 120)">
+    <rect x="95" y="8" width="22" height="48" fill="#8b3a2e"/><rect x="91" y="2" width="30" height="10" rx="2" fill="#fff"/>
+    <rect x="10" y="62" width="190" height="95" fill="#a3433a"/>
+    <path d="M-6 66L105 8l111 58z" fill="#3b2a24"/><path d="M-6 66L105 8l111 58q-10 8-18 2L105 22 12 68q-10 6-18-2z" fill="#fff"/>
+    <rect x="30" y="85" width="38" height="34" rx="2" fill="#ffd978"/><path d="M49 85v34M30 102h38" stroke="#7a4a1c" stroke-width="3"/>
+    <rect x="140" y="85" width="38" height="34" rx="2" fill="#ffd978"/><path d="M159 85v34M140 102h38" stroke="#7a4a1c" stroke-width="3"/>
+    <rect x="86" y="105" width="38" height="52" rx="3" fill="#5a3a14"/><circle cx="116" cy="132" r="2.5" fill="#e8c36a"/>
+    <ellipse cx="105" cy="158" rx="105" ry="8" fill="#fff"/>
+    <g class="smoke"><circle cx="106" cy="-4" r="7"/><circle cx="106" cy="-4" r="7"/><circle cx="106" cy="-4" r="7"/></g>
+  </g>
+  <g transform="translate(200 120)">
+    <circle cx="50" cy="150" r="34" fill="#fff"/><circle cx="50" cy="96" r="25" fill="#fff"/><circle cx="50" cy="56" r="18" fill="#fff"/>
+    <path d="M32 72q18 12 36 0v8q-18 12-36 0z" fill="#d63a52"/><path d="M62 78l4 22 8-2-4-20z" fill="#d63a52"/>
+    <rect x="35" y="32" width="30" height="5" rx="2" fill="#1b1b1b"/><rect x="40" y="14" width="20" height="20" rx="2" fill="#1b1b1b"/><rect x="40" y="26" width="20" height="4" fill="#a3243b"/>
+    <circle cx="44" cy="52" r="2" fill="#222"/><circle cx="56" cy="52" r="2" fill="#222"/><path d="M50 57l16 3-16 3z" fill="#f08a2c"/>
+    <circle cx="50" cy="92" r="2.2" fill="#222"/><circle cx="50" cy="104" r="2.2" fill="#222"/><circle cx="50" cy="118" r="2.2" fill="#222"/>
+    <path d="M26 98l-26-18m5 6l-8-8M74 98l26-22m-6 8l8-8" stroke="#6b431c" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <ellipse cx="50" cy="182" rx="40" ry="6" fill="#dbe7ee"/>
+  </g>
+</svg></section>
+<button id="music-toggle" class="music-toggle" type="button" aria-pressed="true" aria-label="Silenciar música de fondo" hidden>♪</button>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+  <div class="modal-card">
+    <button id="modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+    <h2 id="modal-title"></h2>
+    <div id="modal-body"></div>
+  </div>
+</div>
+<script src="js/config.js"></script>
+<script src="js/date-manager.js"></script>
+<script src="js/storage-manager.js"></script>
+<script src="js/content-manager.js"></script>
+<script src="js/modal-manager.js"></script>
+<script src="js/music-manager.js"></script>
+<script src="js/animation-manager.js"></script>
+<script src="js/calendar.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

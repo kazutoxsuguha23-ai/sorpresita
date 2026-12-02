@@ -23,8 +23,8 @@ Advent.CONFIG = {
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
-  testMode: true,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
-  testDate: "2026-12-1",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
+  testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
+  testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
 
@@ -56,6 +56,9 @@ Advent.CONFIG = {
   // Volumen de los audios de las casillas, de 0 (nada) a 1 (máximo). Para una casilla: audioVolume: 0.5
   audioVolume: 1,
 
+  //Zoom
+  imageZoom: true,
+
   // Música de fondo: suena en toda la página (con botón ♪ para silenciarla) y se pausa sola
   // mientras suena un audio o vídeo dentro de una casilla.
   // 1) Copia tu canción a assets/audio/   2) Pon enabled en true   3) Escribe su ruta en src
@@ -85,7 +88,24 @@ Advent.DAYS = [
     , image: "assets/images/dia1.jpg"
     , audio: "assets/audio/dia1.mp3", audioVolume: 0.045
   },
-  { day: 2, type: "link", title: "Una idea para hoy", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 2", url: "https://example.com", buttonText: "Descubrir" }, // INSERTAR AQUÍ EL ENLACE
+  { day: 2, type: "custom", title: "Recuerdos...", blocks: [
+  { type: "text", message: "Holi mi amor, bienvenida al día dos. Hoy va a ser un día con unos poquitos recuerdos de como empezó todo, de las primeritas semanas, como nos conocimos etc... Todo empezó con aquel tweet que pusiste sobre Kingdom Hearts, de ahi te respondi a otro más y ya me hablaste tú. Y despúes de 3 meses, una semana y 77365 mensajes (lo he actualizado hoy 2 de diciembre) estoy junto a lo que hoy día considero el amor de mi vida, la persona con la que quiero pasar el resto de mis días, hacerme viejito y formar una familia. Espero que te guste, y nos vemos mañana..." },
+  { type: "gallery", images: [
+      { src: "assets/images/recuerdo1.jpeg", caption: "Como empezó todo..." },
+      { src: "assets/images/recuerdo2.jpeg", caption: "Cuando decidiste hablarme, tal vez no lo sabías pero cambiarías todo mi mundo..." },
+      { src: "assets/images/recuerdo3.jpeg", caption: "Cuando me diste tu insta..." },
+      { src: "assets/images/recuerdo4.jpeg", caption: "Cuando te pedí el número..." },
+      { src: "assets/images/recuerdo5.jpeg", caption: "Nuestros primeros mensajitos en WhatsApp" },
+      { src: "assets/images/recuerdo6.jpeg", caption: "Cuando me seguiste en tu candado..." },
+      { src: "assets/images/recuerdo7.jpeg", caption: "Nuestra primera conversación horny..."},
+      { src: "assets/images/recuerdo8.jpeg", caption: "Nuestra primera llamada en discord...6h y se me pasó como si fuese 1..." },
+      { src: "assets/images/recuerdo9.jpeg", caption: "Nuestra primera conversación en la candado..." },
+      { src: "assets/images/recuerdo10.jpeg", caption: "Cuando nos pusimos las fotos de discord matching de Kirito y Asuna... Me hizo mucha ilusión..." } ] },
+  
+     { type: "text", extra: "PD: Hoy mismo edite esto para recordarte que me tienes subiendome por las paredes, mas caliente que estufa en verano, te quiero comer todita que lo sepas. Te amo mucho <3"},
+      { type: "audio", src: "assets/audio/dia2.mp3", audioVolume: 0.1 }
+  
+] }, // INSERTAR AQUÍ EL ENLACE
   { day: 3, type: "custom", title: "Sorpresa combinada", blocks: [
       { type: "text", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 3" },
       // { type: "image", src: "assets/images/dia3.jpg", alt: "Descripción", caption: "Pie de foto" },  // INSERTAR AQUÍ LA RUTA DE LA FOTOGRAFÍA

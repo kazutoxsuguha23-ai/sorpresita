@@ -69,3 +69,6 @@ Por defecto (`autoplayAudio: true` en `js/config.js`) el audio de una casilla em
 
 ## Volumen del audio de una casilla
 `audioVolume: 0.5` en ese día (de 0 a 1). El general está en `audioVolume` de `config.js`.
+
+## Ampliar fotos
+Al pulsar una foto se ve a pantalla completa (se cierra pulsando o con Esc). Para desactivarlo: `imageZoom: false` en `js/config.js`.

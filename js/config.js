@@ -4,27 +4,27 @@
 const Advent = (globalThis.Advent = globalThis.Advent || {});
 
 Advent.CONFIG = {
-  // --- Textos generales ---
+ // --- Textos generales ---
   name: "Calendario de Adviento",
-  title: "Veinticuatro pequeñas luces",          // INSERTAR AQUÍ EL TÍTULO
-  subtitle: "Una sorpresa cada día hasta Navidad",
-  welcome: "Hecho con cariño, para ti.",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
+  title: "Calendario de Adviento",          // INSERTAR AQUÍ EL TÍTULO
+  subtitle: "Una sorpresita cada día hasta Navidad🥰",
+  welcome: "Hecho con cariño, para el amor de mi vida....",           // INSERTAR AQUÍ EL MENSAJE DE BIENVENIDA
   showCountdown: true,
 
   // --- MENSAJES AL PULSAR UNA VENTANA BLOQUEADA (sale uno al azar) ---
   // INSERTAR AQUÍ TUS MENSAJES: añade, borra o cambia líneas. Cada una va entre comillas y termina en coma.
   lockedMessages: [
-    "Sabía que harías eso... debes esperar.",
-    "Todavía no es el día. Paciencia.",
-    "¡Eh! Esa ventana no se abre hasta su día.",
-    "Qué impaciente... vuelve cuando toque.",
-    "Buen intento, pero aún no."
+    "Sabía que harías eso... debes esperar cielo 💗",
+    "Todavía no es el día. Paciencia 😏",
+    "¡Eh! Esa ventana no se abre hasta su día 😠",
+    "Qué impaciente... soy malo lo se... perdón 🥺",
+    "Buen intento, pero aún no 😑"
   ],
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
   testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
-  testDate: "2026-12-10",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
+  testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
 
@@ -53,15 +53,16 @@ Advent.CONFIG = {
   // Audios de las casillas: true = suenan solos al abrir la ventana; false = hay que darle al play.
   // Para una casilla concreta: audioAutoplay: false (o autoplay: false dentro de un bloque "audio").
   autoplayAudio: true,
-  // Al pulsar una foto se amplía a pantalla completa (true) o no (false)
-  imageZoom: true,
   // Volumen de los audios de las casillas, de 0 (nada) a 1 (máximo). Para una casilla: audioVolume: 0.5
   audioVolume: 1,
+
+  //Zoom
+  imageZoom: true,
 
   // Música de fondo: suena en toda la página (con botón ♪ para silenciarla) y se pausa sola
   // mientras suena un audio o vídeo dentro de una casilla.
   // 1) Copia tu canción a assets/audio/   2) Pon enabled en true   3) Escribe su ruta en src
-  music: { enabled: false, src: "assets/audio/ambiente.mp3", volume: 0.4 }   // volume: de 0 (nada) a 1 (máximo)
+  music: { enabled: true, src: "assets/audio/fondo.mp3", volume: 0.045 }   // volume: de 0 (nada) a 1 (máximo)
 };
 
 /* ===========================================================
@@ -83,18 +84,78 @@ Advent.CONFIG = {
    { day: 1, type: "custom",  title: "...", blocks: [ {type:"text", message:".."}, {type:"image", src:"..", alt:".."}, {type:"audio", src:".."}, {type:"link", url:"..", buttonText:".."} ] }
    =========================================================== */
 Advent.DAYS = [
-  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "// INSERTAR AQUÍ EL TEXTO PERSONALIZADO DEL DÍA 1", extra: "Hoy enciendes la primera luz." },
-  { day: 2, type: "link", title: "Una idea para hoy", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 2", url: "https://example.com", buttonText: "Descubrir" }, // INSERTAR AQUÍ EL ENLACE
-  { day: 3, type: "custom", title: "Sorpresa combinada", blocks: [
-      { type: "text", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 3" },
+  { day: 1, type: "text", title: "Empieza la cuenta atrás", message: "Holi mi vida, feliz 1 de diciembre, ya en nada Navidad... ¿Quien iba a decir que aquel 27 de Agosto de 2026 Kingdom Hearts me traería al amor de mi vida? Si lo piensas bien es muy romántico ¿no? Nuestro juego favorito nos juntó en la vida, y ahora miranos, no te puedo querer más porque es imposible y explotaría de amor jsjsjs. Así que decidí hacerte un calendario de adviento personalizado con cositas nuestras, ya que vi un tiktok al cual diste repost y pusiste QUE BONITOOOOOO🥺 así que dije, ¿COMO NO SE ME HA OCURRIDO ANTES? Mi mujer se merece todo lo mejor del mundo, te mereces lo mejor cielo, asi que espero que te guste y nos vemos mañana con más...", extra: "PD. Aprovecho para recordarte una vez más que te amo con locura <3" 
+    , image: "assets/images/Dia1/dia1.jpg"
+    , audio: "assets/audio/dia1.mp3", audioVolume: 0.045
+  },
+  { day: 2, type: "custom", title: "Recuerdos...", blocks: [
+  { type: "text", message: "Holi mi amor, bienvenida al día dos. Hoy va a ser un día con unos poquitos recuerdos de como empezó todo, de las primeritas semanas, como nos conocimos etc... Todo empezó con aquel tweet que pusiste sobre Kingdom Hearts, de ahi te respondi a otro más y ya me hablaste tú. Y despúes de 3 meses, una semana y 77365 mensajes (lo he actualizado hoy 2 de diciembre) estoy junto a lo que hoy día considero el amor de mi vida, la persona con la que quiero pasar el resto de mis días, hacerme viejito y formar una familia. Espero que te guste, y nos vemos mañana..." },
+  { type: "gallery", images: [
+      { src: "assets/images/Dia2/recuerdo1.jpeg", caption: "Como empezó todo..." },
+      { src: "assets/images/Dia2/recuerdo2.jpeg", caption: "Cuando decidiste hablarme, tal vez no lo sabías pero cambiarías todo mi mundo..." },
+      { src: "assets/images/Dia2/recuerdo3.jpeg", caption: "Cuando me diste tu insta..." },
+      { src: "assets/images/Dia2/recuerdo4.jpeg", caption: "Cuando te pedí el número..." },
+      { src: "assets/images/Dia2/recuerdo5.jpeg", caption: "Nuestros primeros mensajitos en WhatsApp" },
+      { src: "assets/images/Dia2/recuerdo6.jpeg", caption: "Cuando me seguiste en tu candado..." },
+      { src: "assets/images/Dia2/recuerdo7.jpeg", caption: "Nuestra primera conversación horny..."},
+      { src: "assets/images/Dia2/recuerdo8.jpeg", caption: "Nuestra primera llamada en discord...6h y se me pasó como si fuese 1..." },
+      { src: "assets/images/Dia2/recuerdo9.jpeg", caption: "Nuestra primera conversación en la candado..." },
+      { src: "assets/images/Dia2/recuerdo10.jpeg", caption: "Cuando nos pusimos las fotos de discord matching de Kirito y Asuna... Me hizo mucha ilusión..." } ] },
+  
+     { type: "text", extra: "PD: Hoy mismo edite esto para recordarte que me tienes subiendome por las paredes, mas caliente que estufa en verano, te quiero comer todita que lo sepas. Te amo mucho <3"},
+      { type: "audio", src: "assets/audio/dia2.mp3", audioVolume: 0.1 }
+  
+] }, // INSERTAR AQUÍ EL ENLACE
+  { day: 3, type: "custom", title: "Mi punto...", blocks: [
+      { type: "text", message: "Holi holii cielo, bienvenida un día mas a tu calendario de adviento personalizado, hoy día 3 toca un poquito mas de texto lo siento 😔. Que sepas que mientras estoy haciendo esto se me está haciendo complicado el tener que dosificar las cosas y no poner mucho, porque quiero decirte tanto y todo, que se me hace complicado repartirlo jasjsjs, pero bueno imagino que para ti se te hace más difícil aún el tener que esperar un día entero para seguir leyendo porque te conozco jiji, pero se siente habrá que aguantar 😝. Bueno ahora ya si, hoy quería contarte como fue aquel 27 y aquellos primeros mensajes que tuvimos desde mi punto de vista, y es que como bien te acordarás nosotros nos conocimos estando yo de viaje ese 27 de agosto, yo estaba en Edimburgo y de repente una noche en la habitación de donde me quedaba, replanteándome la vida, decidiste escribirme y la verdad que te lo agradezco un montón y no me arrepiento de nada haberte respondido a ese tweet, a partir de ahí seguimos hablando casi todo el tiempo, por no decir todo, que hasta el punto que iba mirando el móvil todo el rato mientras iba por la calle, cuando comía, etc, incluso hubo un punto que me dijeron en reiteradas ocasiones que me dejase un rato el movil. ¿Mi respuesta? Emm no gracias, quiero seguir hablando. Y tu cuñao, UY UY, CON QUIEN HABLAS? QUIEN ES MERY??? JJAJAJAJAS. En dos días me contaste un montón de cosas sobre ti, y yo sobre mi y encima te preocupabas ya por mi de que estuviera bien, que no me pasase nada, etc. No sé, nunca había conectado con nadie tan rápido, quería seguir hablando contigo, me levantaba y te escribía o tenía mensaje tuyo, me hacía  mucha ilusión todo, y a los 2 días creo ya tenía tu numero jsjsj, que por cierto, ¿te acuerdas como te agregué? LA MÁS GUAPA QUE HINATA, y a día de hoy lo sigo pensando, ¿o cuando te envié la fotito de aquel paisaje y te dije UNA VISTA BONITA PARA UNA PERSONITA BONITA 😊? AJAJSJSAJSAJ. En fin cielo, no me arrepiento de nada, ese día me cambiaste la vida que lo sepas... Perdón por la chapa y nos vemos mañana con mas... Te amo mucho y gracias por todo cariño 💗💜"},
+      { type: "gallery", images: [
+        {src: "assets/images/Dia3/dia3_1.jpeg", caption: "Como te agregué la primera vez, y algunos mensajitos tuyos que tengo destacados... <3"},
+        {src: "assets/images/Dia3/dia3_2.jpeg", caption: "Una vista bonita para una personita bonita 😊"}
+      ]},
+      { type: "audio", src: "assets/audio/dia3.mp3", audioVolume: 0.1}
+      // { type: "video", src: "assets/videos/chi.mp4", videoCaption: "Un mensaje..." },
       // { type: "image", src: "assets/images/dia3.jpg", alt: "Descripción", caption: "Pie de foto" },  // INSERTAR AQUÍ LA RUTA DE LA FOTOGRAFÍA
       // { type: "audio", src: "assets/audio/dia3.mp3" },                                                 // INSERTAR AQUÍ EL ARCHIVO DE AUDIO
-      { type: "link", url: "https://example.com", buttonText: "Ver más" } ] },
-  { day: 4, type: "text", title: "Día 4", message: "Texto del día 4."
+      // { type: "link", url: "https://example.com", buttonText: "Ver más" } 
+    ] },
+  { day: 4, type: "custom", title: "La primera vez...", blocks: [
+    { type: "text", message: "Jelouuuu darling, bienvenida al día 4 de tu calendariooo sii 👉😳👈 Hoy bueno, creo que tocará hablar nuestra primera vez... Y es que no sé si tú te acordarás pero la primera vez que escuché tu voz fue el mismo día que volví a casa del viaje, quedamos para jugar una partida y hacer llamada, me pasé todo el vuelo de vuelta pensando en ti, en querer aterrizar para poder seguir hablando contigo 👉👈 y llegar para jugar. Y aunque yo llegué de madrugada a casa, y aún tuve que deshacer todo y cenar, tú me esperaste pacientemente a que terminase para que hiciésemos llamadita 🥺 lo cual me hizo mucha ilusión, nadie había tenido tantas ganas de hablar conmigo nunca. Y bueno pues a la 1am hicimos nuestra primera llamadita, la cual duró 6h, como pudiste ver en el día 2 en la fotito. Que sepas que yo ese día estaba muy nervioso, como ya te conté alguna vez, siempre he sido muy tímido al principio porque no me gusta mucho mi voz 😔 así que estaba un poquito nervioso, pero se me pasó enseguida porque me sentí muy a gusto contigo, y a día de hoy también 🥰 ¿Que qué fue lo primero que pensé? Que que voz más bonita 😲 me podía quedar embobado escuchándote, las 6 horas se me pasaron como si fuesen cinco minutos de lo bien que estaba... Aunque perdimos casi todas las partidas, y al final acabó apagandose tu ordenador (la primera vez jsjsjs) era lo que menos me importaba en ese momento..."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia4/1.jpeg"},
+      { src: "assets/images/Dia4/2.jpeg"},
+      { src: "assets/images/Dia4/3.jpeg"},
+      { src: "assets/images/Dia4/4.jpeg"},
+      { src: "assets/images/Dia4/5.jpeg"},
+      { src: "assets/images/Dia4/6.jpeg"},
+      { src: "assets/images/Dia4/7.jpeg"},
+      { src: "assets/images/Dia4/8.jpeg"},
+      { src: "assets/images/Dia4/9.jpeg"},
+      { src: "assets/images/Dia4/10.jpeg"},
+      { src: "assets/images/Dia4/11.jpeg"},
+      { src: "assets/images/Dia4/12.jpeg"},
+      { src: "assets/images/Dia4/13.jpeg"},
+      { src: "assets/images/Dia4/14.jpeg"},
+      { src: "assets/images/Dia4/15.jpeg"}
+    ]},
+    { type: "text", extra: "Y si aquella primera llamada duró seis horas, no quiero ni imaginar todas las que todavía nos quedan por delante. Porque, sinceramente, no me canso de escucharte y quiero escucharte toda mi vida..."},
+    { type: "audio", src: "assets/audio/dia4.mp3", audioVolume: 0.3}
+  ]
     // , video: "assets/videos/dia4.mp4"      // ← quita las // del principio para poner un vídeo debajo del texto
     // , audio: "assets/audio/dia4.mp3"       // ← quita las // para una música que solo suena en esta casilla
   },
-  { day: 5, type: "text", title: "Día 5", message: "Texto del día 5." },
+  { day: 5, type: "custom", title: "Día 5", blocks: [
+    { type: "text", message: "Bonjour mon amour, welcome al día 5. Hoy voy a hablarte, de mis héroes, que me vieron crecer. Okno, hoy creo que toca recordar aquella vez en la que te te propuse conocernos más en el ámbito romántico y te hice una web cartita diciendotelo. Por lo que me contaste más tarde también te quedaste un poco verbo tubi, y me respondiste que preferías ir despacito, a lo que te dije que obvio que esa era mi intención y que simplemente quería dejar claro que me interesabas. Y bueno, despacio despacio no es que fuésemos, a los pocos días ya estábamos llamándonos mi vida, amor, cielo, diciendo te quiero y te amo, etc. Un día me preguntaste que éramos y dijimos que ser pareja mejor decirlo cuando nos viésemos, pero aun así nos comportamos como tal. La verdad que no me arrepiento de nada, llegaste a mi vida sin buscarte, y encontré el amor de verdad, el amor de mi vida, y así quiero estar contigo para siempre. ¿Sábes que me parece lo más bonito? Que buscando en la conversación, releyendo todo, me dí cuenta que todo surgió solo, que vale sí, yo puede que incentivase un poquito con la carta, pero el decirnos amor, o llegar a ese punto fue solo y natural. Quiero que sepas, que te quiero y amo mucho de verdad."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia5/1.jpeg"},
+      { src: "assets/images/Dia5/2.jpeg"},
+      { src: "assets/images/Dia5/3.jpeg"},
+      { src: "assets/images/Dia5/4.jpeg"},
+      { src: "assets/images/Dia5/5.jpeg"}
+    ]},
+    { type: "text", extra: "Agradezco a la vida por cruzarme en tu camino, no me arrepiento de nada, tengo muchas ganas de verte y poder abrazarte, ojalá sea prontito... Te amo mucho mi vida <3"},
+    { type: "link", url: "https://holiwi.vercel.app/", buttonText: "¿Te acuerdas...? Pulsame"},
+    { type: "audio", src: "assets/audio/dia5.mp3", audioVolume: 0.2}
+  ] },
   { day: 6, type: "text", title: "Día 6", message: "Texto del día 6." },
   { day: 7, type: "text", title: "Día 7", message: "Texto del día 7." },
   { day: 8, type: "text", title: "Día 8", message: "Texto del día 8." },

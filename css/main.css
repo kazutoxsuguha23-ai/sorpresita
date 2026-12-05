@@ -82,8 +82,8 @@ footer{padding-bottom:0}
 .big .sash.left{left:10px}.big .sash.right{right:10px}
 .big .num{font-size:clamp(3rem,9vw,5.6rem)}
 .big .door.is-open .num,.big .door.opening .num{font-size:1.6rem;top:calc(100% - 30px)}
-/* Móvil: misma rejilla 6x5 que en ordenador (el 25 sigue grande y en el centro), solo más compacta */
-@media(max-width:520px){main{padding:12px 8px}.calendar{gap:6px}.num{font-size:1.2rem}.big .num{font-size:2.6rem}.big .inside{font-size:2.6rem}.big .sash{border-width:3px}}
+/* Móvil y tablet: 3 columnas; el 25 ocupa 2 filas a todo el ancho, con 12 ventanas arriba y 12 abajo */
+@media(max-width:820px){.calendar{grid-template-columns:repeat(3,1fr);max-width:620px;margin-inline:auto}.calendar li.big{grid-column:1/-1;grid-row:5/7}}
 /* Mensaje de ventana bloqueada */
 .toast{position:fixed;top:18px;left:50%;z-index:20;max-width:min(90vw,420px);padding:.8em 1.2em;border-radius:12px;background:var(--cream);color:var(--ink);border:2px solid var(--gold);box-shadow:0 10px 30px #000a;text-align:center;transform:translate(-50%,-20px);opacity:0;transition:transform .3s var(--ease),opacity .3s;pointer-events:none}
 .toast[hidden]{display:none}.toast.show{transform:translate(-50%,0);opacity:1}

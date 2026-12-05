@@ -143,7 +143,7 @@ Advent.DAYS = [
     // , video: "assets/videos/dia4.mp4"      // ← quita las // del principio para poner un vídeo debajo del texto
     // , audio: "assets/audio/dia4.mp3"       // ← quita las // para una música que solo suena en esta casilla
   },
-  { day: 5, type: "custom", title: "Día 5", blocks: [
+  { day: 5, type: "custom", title: "Confesión...", blocks: [
     { type: "text", message: "Bonjour mon amour, welcome al día 5. Hoy voy a hablarte, de mis héroes, que me vieron crecer. Okno, hoy creo que toca recordar aquella vez en la que te te propuse conocernos más en el ámbito romántico y te hice una web cartita diciendotelo. Por lo que me contaste más tarde también te quedaste un poco verbo tubi, y me respondiste que preferías ir despacito, a lo que te dije que obvio que esa era mi intención y que simplemente quería dejar claro que me interesabas. Y bueno, despacio despacio no es que fuésemos, a los pocos días ya estábamos llamándonos mi vida, amor, cielo, diciendo te quiero y te amo, etc. Un día me preguntaste que éramos y dijimos que ser pareja mejor decirlo cuando nos viésemos, pero aun así nos comportamos como tal. La verdad que no me arrepiento de nada, llegaste a mi vida sin buscarte, y encontré el amor de verdad, el amor de mi vida, y así quiero estar contigo para siempre. ¿Sábes que me parece lo más bonito? Que buscando en la conversación, releyendo todo, me dí cuenta que todo surgió solo, que vale sí, yo puede que incentivase un poquito con la carta, pero el decirnos amor, o llegar a ese punto fue solo y natural. Quiero que sepas, que te quiero y amo mucho de verdad."},
     { type: "gallery", images: [
       { src: "assets/images/Dia5/1.jpeg"},
@@ -156,7 +156,19 @@ Advent.DAYS = [
     { type: "link", url: "https://holiwi.vercel.app/", buttonText: "¿Te acuerdas...? Pulsame"},
     { type: "audio", src: "assets/audio/dia5.mp3", audioVolume: 0.2}
   ] },
-  { day: 6, type: "text", title: "Día 6", message: "Texto del día 6." },
+  { day: 6, type: "custom", title: "Cuando te vi...", blocks: [
+    { type: "text", message: "Holi mi vida buenas noches, porque imagino que estarás leyendo esto a media noche cuando sea la hora, no lo sé pero tampoco tengo dudas jiji y si me equivoco me lo dices mimimi 😝. Weno cielo, hoy vengo a recordarte nuestra primera videollamadita... Seguramente pensarás que la primera vez que te vi fue en fotitos, y razón no te falta, pero eso lo dejaremos para otro dia... Hoy toca hablar de la primera vez que te vi de verdad, en videollamada, que no se si te acordarás pero fue porque me querías enseñar tus cartitas del lol y one piece y todas las que tenías, porque ibas a ordenarlas y me dijiste, si quieres te las enseño... A lo que obviamente dije que si jiji. Al principio te daba vergüencita diciendo que tu cara lo jode todo, hay que ver... desde siempre boba, pero mi boba 🥺 Al final te armaste de valor y sí pusiste la cámara, yo nunca había hecho videollamada antes con nadie que lo sepas... Pero por ti le cogí la cámara a mi hermano y aunque dio 200 millones de problemas (que a día de hoy sigue dando .-.) conseguí ponerla y encenderla, y tu: MIRALO, y yo asi 😳😳😳 JAJSJAJ también me daba vergüencita, como sabes siempre he tenido complejos, pero en ese momento me daba todo igual solo quería verte y que me vieses y hacerte sentir cómoda 😊 Seguramente quieras saber que fue lo primero que pensé al verte, pues mi cara estaba así: 😍 que chica más guapa, y lo digo enserio, yo estaba un poquito nerviosito como seguramente te percataste ese día jijij. Pero bueno, la llamada se me pasó volando, me hiciste sentir muy cómodo y a gusto, que, a día de hoy me sigue pasando cada vez que hacemos llamada, pueden ser horas, que se me pasan enseguida de lo bien que me siento con tu compañía... Y bueno ya al final se te apagó tu pc, haciendo travesuras el pc desde chiquito JSJSJ y ya a partir de ahí todas las llamadas de discord fueron videollamadas... Quiero decirte tantas cosas... Pero me las guardaré para futuros días, te amo mucho cielo que lo sepas...🥺💗 Nos vemos mañana con mas..."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia6/1.jpeg"},
+      { src: "assets/images/Dia6/2.jpeg"},
+      { src: "assets/images/Dia6/3.jpeg"},
+      { src: "assets/images/Dia6/4.jpeg"},
+      { src: "assets/images/Dia6/5.jpeg"},
+      { src: "assets/images/Dia6/6.jpeg"}
+    ]},
+    { type: "text", extra: "Y es que, aunque al principio nos diese vergüenza enseñarnos, ahora no sabes lo mucho que me gusta poder verte mientras hablamos, ver tus gestitos, tus expresiones y esa carita tan preciosa y esa sonrisita tan bonita que tienes. Y porfa, que esos ojazos no dejen de mirarme nunca..."},
+    { type: "audio", src: "assets/audio/dia6.mp3", audioVolume: 0.2}
+  ] },
   { day: 7, type: "text", title: "Día 7", message: "Texto del día 7." },
   { day: 8, type: "text", title: "Día 8", message: "Texto del día 8." },
   { day: 9, type: "text", title: "Día 9", message: "Texto del día 9." },

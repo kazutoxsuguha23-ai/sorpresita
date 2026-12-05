@@ -143,7 +143,19 @@ Advent.DAYS = [
     // , video: "assets/videos/dia4.mp4"      // ← quita las // del principio para poner un vídeo debajo del texto
     // , audio: "assets/audio/dia4.mp3"       // ← quita las // para una música que solo suena en esta casilla
   },
-  { day: 5, type: "text", title: "Día 5", message: "Texto del día 5." },
+  { day: 5, type: "custom", title: "Día 5", blocks: [
+    { type: "text", message: "Bonjour mon amour, welcome al día 5. Hoy voy a hablarte, de mis héroes, que me vieron crecer. Okno, hoy creo que toca recordar aquella vez en la que te te propuse conocernos más en el ámbito romántico y te hice una web cartita diciendotelo. Por lo que me contaste más tarde también te quedaste un poco verbo tubi, y me respondiste que preferías ir despacito, a lo que te dije que obvio que esa era mi intención y que simplemente quería dejar claro que me interesabas. Y bueno, despacio despacio no es que fuésemos, a los pocos días ya estábamos llamándonos mi vida, amor, cielo, diciendo te quiero y te amo, etc. Un día me preguntaste que éramos y dijimos que ser pareja mejor decirlo cuando nos viésemos, pero aun así nos comportamos como tal. La verdad que no me arrepiento de nada, llegaste a mi vida sin buscarte, y encontré el amor de verdad, el amor de mi vida, y así quiero estar contigo para siempre. ¿Sábes que me parece lo más bonito? Que buscando en la conversación, releyendo todo, me dí cuenta que todo surgió solo, que vale sí, yo puede que incentivase un poquito con la carta, pero el decirnos amor, o llegar a ese punto fue solo y natural. Quiero que sepas, que te quiero y amo mucho de verdad."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia5/1.jpeg"},
+      { src: "assets/images/Dia5/2.jpeg"},
+      { src: "assets/images/Dia5/3.jpeg"},
+      { src: "assets/images/Dia5/4.jpeg"},
+      { src: "assets/images/Dia5/5.jpeg"}
+    ]},
+    { type: "text", extra: "Agradezco a la vida por cruzarme en tu camino, no me arrepiento de nada, tengo muchas ganas de verte y poder abrazarte, ojalá sea prontito... Te amo mucho mi vida <3"},
+    { type: "link", url: "https://holiwi.vercel.app/", buttonText: "¿Te acuerdas...? Pulsame"},
+    { type: "audio", src: "assets/audio/dia5.mp3", audioVolume: 0.2}
+  ] },
   { day: 6, type: "text", title: "Día 6", message: "Texto del día 6." },
   { day: 7, type: "text", title: "Día 7", message: "Texto del día 7." },
   { day: 8, type: "text", title: "Día 8", message: "Texto del día 8." },

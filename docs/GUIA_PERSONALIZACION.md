@@ -72,3 +72,6 @@ Por defecto (`autoplayAudio: true` en `js/config.js`) el audio de una casilla em
 
 ## Ampliar fotos
 Al pulsar una foto se ve a pantalla completa (se cierra pulsando o con Esc). Para desactivarlo: `imageZoom: false` en `js/config.js`.
+
+## Pie de vídeo
+En un bloque o día de tipo vídeo: `caption: "Texto"`. Si el vídeo va añadido a un texto o foto (`video:` / `videoEmbed:`), usa `videoCaption: "Texto"`.

@@ -23,7 +23,7 @@ Orden de carga (todos cuelgan de `Advent`):
 `css/main.css` agrupa base, layout, calendario, animaciones, modal y responsive (cambio respecto al esquema original, por simplicidad). Solo conviene editar `config.js`.
 
 ## 4. Personalización
-Ver `GUIA_PERSONALIZACION.md`. El calendario tiene 25 días: 24 ventanas pequeñas y el día 25 como ventana grande central (`li.big` en `main.css`). Cambiar el número de ventanas exige tocar `calendar.js`, `date-manager.js` y las reglas de rejilla (no está parametrizado).
+Ver `GUIA_PERSONALIZACION.md`. El calendario tiene 25 días: 24 ventanas pequeñas y el día 25 como ventana grande central (`li.big` en `main.css`: rejilla de 6 columnas × 5 filas en todos los tamaños, con el 25 en columnas 3-4 y filas 2-4). Cambiar el número de ventanas exige tocar `calendar.js`, `date-manager.js` y las reglas de rejilla (no está parametrizado).
 
 ## 5. Fechas
 `getToday` devuelve `{y,m,d}` numéricos: del dispositivo (o de `timeZone` con `Intl.DateTimeFormat`) o, con `testMode`, de `testDate`/`?fecha=`. `canOpenDay(day,today,year)`: año anterior → false; posterior → true; mes < 12 → false; si no, `today.d >= day`. Sin horas, no hay desfases de zona. Al cambiar de día, recarga. Otro año: cambia `year` (el progreso se guarda por año). En pruebas aparece un banner rojo.

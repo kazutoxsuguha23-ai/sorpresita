@@ -169,7 +169,32 @@ Advent.DAYS = [
     { type: "text", extra: "Y es que, aunque al principio nos diese vergüenza enseñarnos, ahora no sabes lo mucho que me gusta poder verte mientras hablamos, ver tus gestitos, tus expresiones y esa carita tan preciosa y esa sonrisita tan bonita que tienes. Y porfa, que esos ojazos no dejen de mirarme nunca..."},
     { type: "audio", src: "assets/audio/dia6.mp3", audioVolume: 0.2}
   ] },
-  { day: 7, type: "text", title: "Día 7", message: "Texto del día 7." },
+  { day: 7, type: "custom", title: "El segundo día mas feliz de mi vida...", blocks: [
+    { type: "text", message: "Oaaaa cieloooo, benvinguda al dia set. Conforme voy escribiendo todo me doy cuenta que lo estoy escribiendo en progresión y me parece bonito jsjsj 🤗 Pues para seguir con esta progresión quería contarte sobre la primera vez que me dijiste Te Amo. O mejor dicho sobre el segundo mejor día de mi vida, porque el primero fue conocerte jiji 🥰 Como bien dije en el día 5, dijimos de ir despacito, pero que despacito la verdad no es que fuésemos JAJAJ, porque literalmente a los días ya nos llamábamos de todo, pero bueno que le voy a hacer, estaba, estoy y estaré muy enamorado de ti cielo... Pero en fin que me voy por las ramas, yo nunca olvidaré el día en el que me dijiste por primera vez Te Amo, es cierto que antes de eso ya pues nos llamábamos cielo, amor, te quiero mucho, vida etc, pero un día mirando el móvil con una sonrisa de tonto mientras hablaba contigo sobre lo gilipollas y retrasado que era tu ex, y lo feo que se volvió porque te escribió con una cuenta fake de volver, pero weno no vamos a recordar eso porque me dan ganas de matarlo sinceramente y hablando bien .-. Weno la cosa es que ese día tu tenías que ir al médico, un 13 de septiembre porque te encontrabas mal y tu primo estaba por ahí de fiesta a las 16:20 y yo te dije de llamarte para que no fueses solita, y antes de llamarte te dije que te quería mucho, y tu me dijiste ''Y yo a ti mi vida'' ''Te amo 💗'' En ese momento yo me puse muy feliz porque era la primera vez que me lo decías y me hizo mucha ilusión y muy feliz, tanto que se me salieron las lagrimitas. Ese día me hiciste el hombre mas feliz del mundo, y a día de hoy me sigues haciendo... Te dejo con recuerditos que tengo muchas cositas guardadas de ti aunque no lo creas... y nos vemos mañana..."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia7/1.jpeg"},
+      { src: "assets/images/Dia7/2.jpeg"},
+      { src: "assets/images/Dia7/3.jpeg"},
+      { src: "assets/images/Dia7/4.jpeg"},
+      { src: "assets/images/Dia7/5.jpeg"},
+      { src: "assets/images/Dia7/6.jpeg"},
+      { src: "assets/images/Dia7/7.jpeg"},
+      { src: "assets/images/Dia7/8.jpeg"},
+      { src: "assets/images/Dia7/9.jpeg"},
+      { src: "assets/images/Dia7/10.jpeg"},
+      { src: "assets/images/Dia7/11.jpeg"},
+      { src: "assets/images/Dia7/12.jpeg"},
+      { src: "assets/images/Dia7/13.jpeg"},
+      { src: "assets/images/Dia7/14.jpeg"},
+      { src: "assets/images/Dia7/15.jpeg"},
+      { src: "assets/images/Dia7/16.jpeg"},
+      { src: "assets/images/Dia7/17.jpeg"},
+      { src: "assets/images/Dia7/18.jpeg"},
+      { src: "assets/images/Dia7/19.jpeg"}
+    ]},
+    { type: "text", extra: "Nunca te vayas de mi vida porfi... Te amo muchisimo 🥺"},
+    { type: "audio", src: "assets/audio/dia7.mp3", audioVolume: 0.2}
+  ] },
   { day: 8, type: "text", title: "Día 8", message: "Texto del día 8." },
   { day: 9, type: "text", title: "Día 9", message: "Texto del día 9." },
   { day: 10, type: "text", title: "Día 10", message: "Texto del día 10." },

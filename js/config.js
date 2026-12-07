@@ -195,7 +195,32 @@ Advent.DAYS = [
     { type: "text", extra: "Nunca te vayas de mi vida porfi... Te amo muchisimo 🥺"},
     { type: "audio", src: "assets/audio/dia7.mp3", audioVolume: 0.2}
   ] },
-  { day: 8, type: "text", title: "Día 8", message: "Texto del día 8." },
+  { day: 8, type: "custom", title: "✨Y cuando te vi...✨", blocks: [
+    { type: "text", message: "Holiii muy buenas mi criaturita del señor, o mejor dicho... mi vida, mi amor, mi mundo, mi galaxia, mi universo, mi tesoro más preciado, mi personita más importante, mi todo jsjs 🥰. Aquí tu marido un día más trayéndote otro día de tu calendario de adviento personalizado. En el día de hoy, día 8 quería contarte sobre cómo viví yo la primera vez que te me enviaste una fotito, y si se que rompe un poco el orden porque esto fue antes de que nos llamáramos amor y todo, mimimi, pero bueno ya que se me ocurrió mientras escribía el día anterior pues mejor ahora que en lo último ¿no? 😝 Bueno, seguramente pienses que la primera vez que te vi en foto fue por twitter, y la verdad que razón no te falta, cuando empezamos a hablar un día me contaste que te meabas porque un pavo te abrió por instagram y te dijo la famosa frase de ''Hola, intuyo que estás buena, me equivoco?'' JAJASJ, bueno pues me estabas contando todo eso y yo te dije que no puedo opinar porque te conocía de poquito y pues lo único que tengo de referencia tuyo es tu foto de perfil que es Hinata, así que para mi te asocio a Hinata JASJJ. A lo que tú me dijiste que te podía ver si quiero y me enviaste un post tuyo de twitter en el que salías haciendo imagino que era un trend de 2016 vs 2026, digo imagino porque como ya sabes soy del 67 y tengo 60 años...🙄 Bueno la cosa es que ahí me pareciste muy guapa, tanto en las dos fotitos 🥺😍 pero yo no vine a hablar de esto, si no a hablarte de la primera fotito que me mandaste tu a mi para mi, la cual atesoro con todo mi corazón, el momento en el que me la enviaste me sentí muy feliz, y ya a partir de ahi ha habido muchas más, ya sea haciendo cositas random o posando JSJSJSJ Todas las guardo con mucho cariño que lo sepas... Quería aprovechar también para agradecerte algo, y es que, como sabes, yo también te he pasado muchas fotitos y fotitos de mi de peque y fotos que a mi me dan mucha vergüenza del insti, etc. Que sepas que nunca he enviado fotos a nadie voluntariamente, eres la primera persona, con voluntariamente me refiero a hacerme una foto y mandarla, o una foto mía mandarla, nunca a nadie, eres la primera. Como sabes he sido muy tímido y con muchas inseguridades, por eso gracias por hacerme sentir siempre tan cómodo, respetado y amado 💗... Nos vemos mañana con más, cielo...  "},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia8/1.jpeg"},
+      { src: "assets/images/Dia8/2.jpeg"},
+      { src: "assets/images/Dia8/3.jpeg"},
+      { src: "assets/images/Dia8/4.jpeg"},
+      { src: "assets/images/Dia8/5.jpeg"},
+      { src: "assets/images/Dia8/6.jpeg"},
+      { src: "assets/images/Dia8/7.jpeg", caption: "La primera fotito que me mandaste...🥺"},
+      { src: "assets/images/Dia8/8.jpeg", caption: "Tu rinconcito especial en mi teléfono, tu propio álbum..."}
+    ]},
+    { type: "text", message: "Bueno ahora te dejo con unas fotitos que me encantan y que tengo todas guardadas en tu album el cual es muy especial para mi... También quería hacer mención a mi foto favorita de todas, la cual te hice mientras estábamos en llamada y me puse de fondo de pantalla, sé que me has dicho mil veces que a ti no te gusta que hay mejores, pero te digo en serio cuando digo que es mi favorita, en ese momento no estabas mirando a la pantalla, me estabas mirando a mí con esos ojitos tan preciosos llenos de amor y esa sonrisa tan bonita, la hice porque fue la primera vez que alguien me miraba así cómo me mirabas tú con tanto amor de verdad... 🥺 Así que lo siento mucho, pero es mi foto favorita que lo sepas cielo..."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia8/9.jpeg", caption: "😍😍😍😍😍"},
+      { src: "assets/images/Dia8/10.jpeg", caption: "Mi primer fondo de chat contigo..."},
+      { src: "assets/images/Dia8/11.jpeg", caption: "Te quiero con locura que lo sepas..."},
+      { src: "assets/images/Dia8/12.jpeg", caption: "No he podido tener más suerte en conocer a una chica tan guapa y tan increíble 🥺🥺"},
+      { src: "assets/images/Dia8/13.jpeg", caption: "Cuando tu primo te encerro con el gatete en la terraza... jsjsjsj"},
+      { src: "assets/images/Dia8/14.jpeg", caption: "Mírala ella, to sersi to porno jjsjssjj"},
+      { src: "assets/images/Dia8/15.jpeg", caption: "Cuando Puck me miraba mal porque le robaba a su mami..."},
+      { src: "assets/images/Dia8/16.jpeg", caption: "Me la como 🥺🥰"}
+    ]},
+    { type: "text", extra: "PD. Tengo muchas ganitas de verte y achucharte...🥺💗💜"},
+    { type: "audio", src: "assets/audio/dia8.mp3", audioVolume: 0.1}
+  ] },
   { day: 9, type: "text", title: "Día 9", message: "Texto del día 9." },
   { day: 10, type: "text", title: "Día 10", message: "Texto del día 10." },
   { day: 11, type: "text", title: "Día 11", message: "Texto del día 11." },

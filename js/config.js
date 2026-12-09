@@ -170,7 +170,7 @@ Advent.DAYS = [
     { type: "audio", src: "assets/audio/dia6.mp3", audioVolume: 0.2}
   ] },
   { day: 7, type: "custom", title: "El segundo día mas feliz de mi vida...", blocks: [
-    { type: "text", message: "Oaaaa cieloooo, benvinguda al dia set. Conforme voy escribiendo todo me doy cuenta que lo estoy escribiendo en progresión y me parece bonito jsjsj 🤗 Pues para seguir con esta progresión quería contarte sobre la primera vez que me dijiste Te Amo. O mejor dicho sobre el segundo mejor día de mi vida, porque el primero fue conocerte jiji 🥰 Como bien dije en el día 5, dijimos de ir despacito, pero que despacito la verdad no es que fuésemos JAJAJ, porque literalmente a los días ya nos llamábamos de todo, pero bueno que le voy a hacer, estaba, estoy y estaré muy enamorado de ti cielo... Pero en fin que me voy por las ramas, yo nunca olvidaré el día en el que me dijiste por primera vez Te Amo, es cierto que antes de eso ya pues nos llamábamos cielo, amor, te quiero mucho, vida etc, pero un día mirando el móvil con una sonrisa de tonto mientras hablaba contigo sobre lo gilipollas y retrasado que era tu ex, y lo feo que se volvió porque te escribió con una cuenta fake de volver, pero weno no vamos a recordar eso porque me dan ganas de matarlo sinceramente y hablando bien .-. Weno la cosa es que ese día tu tenías que ir al médico, un 13 de septiembre porque te encontrabas mal y tu primo estaba por ahí de fiesta a las 16:20 y yo te dije de llamarte para que no fueses solita, y antes de llamarte te dije que te quería mucho, y tu me dijiste ''Y yo a ti mi vida'' ''Te amo 💗'' En ese momento yo me puse muy feliz porque era la primera vez que me lo decías y me hizo mucha ilusión y muy feliz, tanto que se me salieron las lagrimitas. Ese día me hiciste el hombre mas feliz del mundo, y a día de hoy me sigues haciendo... Te dejo con recuerditos que tengo muchas cositas guardadas de ti aunque no lo creas... y nos vemos mañana..."},
+    { type: "text", message: "Oaaaa cieloooo, benvinguda al dia set. Conforme voy escribiendo todo me doy cuenta que lo estoy escribiendo en progresión y me parece bonito jsjsj 🤗 Pues para seguir con esta progresión quería contarte sobre la primera vez que me dijiste Te Amo. O mejor dicho sobre el segundo mejor día de mi vida, porque el primero fue conocerte jiji 🥰 Como bien dije en el día 5, dijimos de ir despacito, pero que despacito la verdad no es que fuésemos JAJAJ, porque literalmente a los días ya nos llamábamos de todo, pero bueno que le voy a hacer, estaba, estoy y estaré muy enamorado de ti cielo... Pero en fin que me voy por las ramas, yo nunca olvidaré el día en el que me dijiste por primera vez Te Amo, es cierto que antes de eso ya pues nos llamábamos cielo, amor, te quiero mucho, vida etc, pero un día mirando el móvil con una sonrisa de tonto mientras hablaba contigo sobre lo gilipollas y retrasado que era tu ex, y lo feo que se volvió porque te escribió con una cuenta fake de volver, pero weno no vamos a recordar eso porque me dan ganas de matarlo sinceramente y hablando bien .-. Weno la cosa es que ese día tu tenías que ir al médico, un 13 de septiembre porque te encontrabas mal y tu primo estaba por ahí de fiesta a las 16:20 y yo te dije de llamarte para que no fueses solita, y antes de llamarte te dije que te quería mucho, y tú me dijiste ''Y yo a ti mi vida'' ''Te amo 💗'' En ese momento yo me puse muy feliz porque era la primera vez que me lo decías y me hizo mucha ilusión y muy feliz, tanto que se me salieron las lagrimitas. Ese día me hiciste el hombre mas feliz del mundo, y a día de hoy me sigues haciendo... Te dejo con recuerditos que tengo muchas cositas guardadas de ti aunque no lo creas... y nos vemos mañana..."},
     { type: "gallery", images: [
       { src: "assets/images/Dia7/1.jpeg"},
       { src: "assets/images/Dia7/2.jpeg"},
@@ -245,7 +245,42 @@ Advent.DAYS = [
     { type: "text", extra: "TE AMO TE AMO TE AMO TE AMO TE AMOOOOOOO 💗💗💗💗"},
     { type: "audio", src: "assets/audio/dia9.mp3", audioVolume: 0.1}
   ] },
-  { day: 10, type: "text", title: "Día 10", message: "Texto del día 10." },
+  { day: 10, type: "custom", title: "🔥Nuestro futuro...🔥", blocks: [
+    { type: "text", message: "Kon'nichiwaaa anataa 👉👈 bienvenida al día 10, día par como a ti te gusta jsjsjs. Hoy me dedicaré a decir cositas que me hicieron enamorarme y que me enamoran de ti cada vez más... Y bueno obviamente a parte de que me quieras, me ames y me desees, lo que me hizo enamorarme aún más de ti, fue que cuando un día que estabas de bajón, te dije que estaré siempre contigo, que no te pienso dejar ir por nada en la vida, porque quiero pasar el resto de mi vida contigo, casarnos y llegar a viejitos juntos, y tú me respondiste que por favor y gracias que me amabas mucho... eso me hizo muy feliz que lo sepas, que siguieses pensando en un futuro conmigo, me hizo mucha ilusión y la persona más feliz del mundo, nunca antes nadie había querido nada asi conmigo, pero tú me demostraste que sí que quieres y que merece la pena luchar por ti y nosotros🥺... Otras cosas que me enamoran de ti, pueees cuando en videollamada te digo algo que te da vergüencita y giras la cabeza para que no te vea... tus estornuditos de pikachu... tus gustos, los cuales compartimos muchos de ellos... tu obsesión con Jay Wheeler, el cómo cantas cuando estamos en llamadita... el como cada vez me siento más cerca de ti cuando me cuentas tu día, las cosas que te pasan aunque parezca tontería, cuando te pasa algo, como me hablas de tu pasado, de tu familia, parece tontería pero esas cosas me hacen muy feliz porque me siento incluido en tu vida y cada vez más... que me digas que me quieres, que me amas, amoooo jsjsjsj 🥰... Y bueno hay más cositas que me reservaré para otro momento... En fin te dejo con la dicha conversación mi vida..."},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia10/1.jpeg"},
+      { src: "assets/images/Dia10/2.jpeg"},
+      { src: "assets/images/Dia10/3.jpeg"},
+      { src: "assets/images/Dia10/4.jpeg"},
+      { src: "assets/images/Dia10/5.jpeg"},
+      { src: "assets/images/Dia10/6.jpeg"},
+      { src: "assets/images/Dia10/7.jpeg"},
+      { src: "assets/images/Dia10/8.jpeg"},
+      { src: "assets/images/Dia10/9.jpeg"},
+      { src: "assets/images/Dia10/10.jpeg", caption: "Miraaaa cuando compartimos un Paopuuuu 🥺 Para siempre..."}
+    ]},
+    { type: "text", message: "Bueno también quería hacer mención a otra conversación que sucedió antes que la anterior, y fue la primera vez que tú me dijiste que querías un futuro conmigo... Y es que me gusta mucho porque pasamos de una conversación horny 😳 a la conversación más bonita y preciosa que he tenido en mi vida🥺... te dejo que lo leas por ti misma..."},
+    { type: "gallery", images: [
+      {src: "assets/images/Dia10/11.jpeg"},
+      {src: "assets/images/Dia10/12.jpeg"},
+      {src: "assets/images/Dia10/13.jpeg"},
+      {src: "assets/images/Dia10/14.jpeg"},
+      {src: "assets/images/Dia10/15.jpeg"},
+      {src: "assets/images/Dia10/16.jpeg"},
+      {src: "assets/images/Dia10/17.jpeg"},
+      {src: "assets/images/Dia10/18.jpeg"},
+      {src: "assets/images/Dia10/19.jpeg"},
+      {src: "assets/images/Dia10/20.jpeg"},
+      {src: "assets/images/Dia10/21.jpeg"},
+      {src: "assets/images/Dia10/22.jpeg"},
+      {src: "assets/images/Dia10/23.jpeg"},
+      {src: "assets/images/Dia10/24.jpeg"},
+      {src: "assets/images/Dia10/25.jpeg"},
+      {src: "assets/images/Dia10/26.jpeg"},
+    ]},
+    { type: "text", extra: "Quiero que sepas que a día de hoy sigo queriendo ese futuro y esa vida a tu lado.... 💗💜"},
+    { type: "audio", src: "assets/audio/dia10.mp3", audioVolume: 0.1}
+  ] },
   { day: 11, type: "text", title: "Día 11", message: "Texto del día 11." },
   { day: 12, type: "text", title: "Día 12", message: "Texto del día 12." },
   { day: 13, type: "text", title: "Día 13", message: "Texto del día 13." },

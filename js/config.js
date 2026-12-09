@@ -259,7 +259,7 @@ Advent.DAYS = [
       { src: "assets/images/Dia10/9.jpeg"},
       { src: "assets/images/Dia10/10.jpeg", caption: "Miraaaa cuando compartimos un Paopuuuu 🥺 Para siempre..."}
     ]},
-    { type: "text", message: "Bueno también quería hacer mención a otra conversación que sucedió antes que la anterior, y fue la primera vez que tú me dijiste que querías un futuro conmigo... Y es que me gusta mucho porque pasamos de una conversación horny 😳 a la conversación más bonita y preciosa que he tenido en mi vida🥺... te dejo que lo leas por ti misma..."},
+    { type: "text", message: "Bueno también quería hacer mención a otra conversación que sucedió antes que la anterior, y fue la primera vez que tú me dijiste que querías un futuro conmigo... Y si la anterior ya me hizo muy feliz y fue después imagínate esta... Y es que me gusta mucho porque pasamos de una conversación horny 😳 a la conversación más bonita y preciosa que he tenido en mi vida🥺... te dejo que lo leas por ti misma..."},
     { type: "gallery", images: [
       {src: "assets/images/Dia10/11.jpeg"},
       {src: "assets/images/Dia10/12.jpeg"},

@@ -259,7 +259,7 @@ Advent.DAYS = [
       { src: "assets/images/Dia10/9.jpeg"},
       { src: "assets/images/Dia10/10.jpeg", caption: "Miraaaa cuando compartimos un Paopuuuu 🥺 Para siempre..."}
     ]},
-    { type: "text", message: "Bueno también quería hacer mención a otra conversación que sucedió antes que la anterior, y fue la primera vez que tú me dijiste que querías un futuro conmigo... Y si la anterior ya me hizo muy feliz y fue después imagínate esta... Y es que me gusta mucho porque pasamos de una conversación horny 😳 a la conversación más bonita y preciosa que he tenido en mi vida🥺... te dejo que lo leas por ti misma..."},
+    { type: "text", message: "Bueno también quería hacer mención a otra conversación que sucedió antes que la anterior, y fue la primera vez que tú me dijiste que querías un futuro conmigo... Y es que me gusta mucho porque pasamos de una conversación horny 😳 a la conversación más bonita y preciosa que he tenido en mi vida🥺... te dejo que lo leas por ti misma..."},
     { type: "gallery", images: [
       {src: "assets/images/Dia10/11.jpeg"},
       {src: "assets/images/Dia10/12.jpeg"},
@@ -281,7 +281,12 @@ Advent.DAYS = [
     { type: "text", extra: "Quiero que sepas que a día de hoy sigo queriendo ese futuro y esa vida a tu lado.... 💗💜"},
     { type: "audio", src: "assets/audio/dia10.mp3", audioVolume: 0.1}
   ] },
-  { day: 11, type: "text", title: "Día 11", message: "Texto del día 11." },
+  { day: 11, type: "custom", title: "💦Cositas...💦", blocks: [
+    { type: "text", message: "Ahlaan ya habibi 🙉, bienvenida al día 11 de tu calendario. Hoy no vengo a ponerme tan sentimental como ayer, o eso intentaré JAJAJA. Hoy quería dedicarte un día a todas esas tonterías nuestras que seguramente si las ve otra persona no entendería absolutamente nada, bueno en la mayoría de casos, pero que para nosotros son tan especiales... Sé que habrán muchas más que no están y que seguramente hayamos dicho nuevas tras escribir esto, pero me reservaré para más días porque si te digo todo ya🙄..."},
+    { type: "image", src: "assets/images/Dia11/1.jpeg"},
+    { type: "text", extra: "Bé per fer-ho especial et dedicaré unes paraules en català, ho he escrit jo a mà amb el meu coneixement de la llengua valenciana, però he utilitzat el traductor per comprovar quines paraules canvien, no m'ho tinguis en compte boba 😝. I bé volia dir-te que Doraemon pot tenir moltes coses increïbles a la butxaca màgica, però mai tindrà la dona més increïble del planeta, perquè ja la tinc jo, et tinc a tu 😏😏 Que sàpigues que tots utilitzen la porta màgica per anar a llocs increïbles, jo la utilitzaria una vegada i una altra per anar a veure't i poder estar juntets 😳😳 I bé, ja ni et parlo de la màquina del temps, perquè jo la utilitzaria per anar cap a aquest futur junts 😉😉 Bueno, no se si el traductor se habrá colado en algo, pero yo lo escribí medianamente bien creo yo ehhh, en fin, espero que te haya gustado cielo y nos vemos mañana con más... Te amo demasiadoooooo <3333"},
+    { type: "audio", src: "assets/audio/dia11.mp3", audioVolume: 0.5}
+  ] },
   { day: 12, type: "text", title: "Día 12", message: "Texto del día 12." },
   { day: 13, type: "text", title: "Día 13", message: "Texto del día 13." },
   { day: 14, type: "text", title: "Día 14", message: "Texto del día 14." },

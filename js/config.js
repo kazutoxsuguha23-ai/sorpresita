@@ -310,7 +310,18 @@ Advent.DAYS = [
     { type: "text", extra: "Te amo muchísimo, mi Keyblader Chiquita JSDJJ 🥺❤️❤️"},
     { type: "audio", src: "assets/audio/dia12.mp3", audioVolume: 0.16}
   ] },
-  { day: 13, type: "text", title: "Día 13", message: "Texto del día 13." },
+  { day: 13, type: "custom", title: "👨‍👩‍👧Un regalo...👨‍👩‍👧", blocks: [
+    { type: "text", message: "Privet, privet, moya zhizn' bienvenida al día con una rima poderosa y sabrosa y grosa y gosa esta prosa AJSDKAJSDKJ 😝❤️ En fin, hoy vengo a hablarte de alguien muy especial para nosotros, alguien que llegó a nuestras vidas sin esperarlo y que, desde entonces, se ha convertido en una parte fundamental de nosotros... Sí, estoy hablando de nuestra queridísima hija, KUROMI JAKSJDKJ 🤗 "},
+    { type: "text", message: "Y es que seguramente (espero porque sino se pondrá triste) recordarás que cuando fui al Salón Manga te compré una Kuromi pequeñita porque me acordé de ti al verla (en verdad llevaba pensando en ti todo el día y buscando algo que comprarte de detallito...) y quise hacerte un detallito. Mi intención era dártela cuando nos viéramos, para que tuvieses un detallito mío y pudieras tenerla contigo y acordarte de mí siempre que la vieses... Pero claro, lo que no me esperaba era que acabásemos adoptándola entre los dos. 😭"},
+    { type: "text", message: "Porque recuerdo perfectamente que te dije «mira, esto es tuyo», y tú, me respondiste que no, que era nuestro. Y yo, evidentemente, no podía hacer otra cosa que aceptar que acabábamos de tener nuestra primera hija JASKDJAK 🙄🙄 Pero que sepas que me hizo mucha ilusión, no sé puede parecer una tontería pero me hizo feliz jsjsj..."},
+    { type: "image", src: "assets/images/Dia13/1.jpg"},
+    { type: "text", message: "Desde entonces, somos oficialmente una familia de tres, aunque uno de sus miembros todavía no sepa hablar, no pague alquiler y dependa completamente de nosotros... Espera... He dicho que no sabe hablar...? 😳"},
+    { type: "video", src: "assets/videos/dia13.mp4"},
+    { type: "text", message: "En fin, mi vida, puede parecer una tontería, pero me hacen muchísima ilusión estas pequeñas cositas nuestras. Me encanta que podamos convertir algo tan sencillo como un peluchito en una anécdota que recordar y que sea algo que compartamos los dos. Y espero que algún día podamos tener muchísimas más cositas así, estando juntitos y pudiendo disfrutar de ellas en persona."},
+    { type: "text", message: "Tenemos que cuidar mucho de nuestra pequeña, que es nuestra responsabilidad como padres. Y no la malcríes demasiado, que ya bastante tiene con tener un padre como yo. 😭"},
+    { type: "text", extra: "Te amo demasiado, bueno, te amamos demasiado ❤️❤️"},
+    { type: "audio", src: "assets/audio/dia13.mp3", audioVolume: 0.1}
+  ] },
   { day: 14, type: "text", title: "Día 14", message: "Texto del día 14." },
   { day: 15, type: "text", title: "Día 15", message: "Texto del día 15." },
   { day: 16, type: "text", title: "Día 16", message: "Texto del día 16." },

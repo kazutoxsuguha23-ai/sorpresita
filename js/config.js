@@ -340,7 +340,35 @@ Advent.DAYS = [
     { type: "text", extra: "Te amo muchísimo, mi vida. Ojalá nos queden infinitas pequeñas cositas por vivir juntitos❤️❤️"},
     { type: "audio", src: "assets/audio/dia14.mp3", audioVolume: 0.1}
   ] },
-  { day: 15, type: "text", title: "Día 15", message: "Texto del día 15." },
+  { day: 15, type: "custom", title: "🎆En todos lados...🎆", blocks: [
+    { type: "text", message: "Salve amor meus, benvenutus ad diem quintum decimum calendarii tui. 😝❤️ Hoy quería hablarte de algo que seguramente te haga darte cuenta de que estás mucho más en mi vida de lo que tú te crees, porque resulta que hay muchísimas cosas que me recuerdan a ti JAJAJAJA. Y es que, aunque algunas sean bastante evidentes y otras más aún porque es que te recuerdo por todo JASKDJ, de una forma u otra has conseguido que muchas cositas de mi día a día me hagan pensar en ti. Así que hoy voy a enumerarte algunas de ellas. 😳"},
+    { type: "image", src: "assets/images/Dia15/1.jpeg"},
+    { type: "text", message: "Empezamos por lo más evidente y que obviamente no podía faltar: Kingdom Hearts. Nuestro querido jueguito, el favorito de los dos y, sobre todo, el culpable de que hoy estemos aquí. Un tweet me trajo al amor de mi vida, qué cosas mas locas... Ahora cada vez que veo algo de Kingdom Hearts inevitablemente me acuerdo de ti, porque ya no es solamente mi juego favorito, sino que también es algo que compartimos y que siempre me va a recordar a nosotros. ❤️"},
+    { type: "image", src: "assets/images/Dia15/2.gif"},
+    { type: "text", message: "Después tenemos a Kuromi, que bueno, no sé por qué será... Quizá porque tenemos una hija en común y soy un padre responsable que piensa en su familia constantemente 🙄 JAJAJAJA. Ahora en serio, aparte de eso, por lo que me recuerda a ti es porque sé que te encanta Kuromi, por eso cada vez que veo algo suyo me acuerdo instantáneamente de ti..."},
+    { type: "image", src: "assets/images/Dia15/3.gif"},
+    { type: "text", message: "También está JoJo's, que creo que no hace falta que te explique demasiado por qué JAJAJAJA. Entre todas las veces que me has hablado de ello, los personajes y las cosas que me has ido enseñando, es imposible que vea algo relacionado con JoJo's y no piense en ti. Aunque todavía me queda mucho por aprender de tu querido anime 😭 y que sepas que me gustaría mucho verlo contigo..."},
+    { type: "image", src: "assets/images/Dia15/4.jpeg"},
+    { type: "text", message: "Y bueno, no podía faltar.... Jay Wheeler. Madre mía, que sepas  que antes de conocerte  si había escuchado antes música de él, pero seguramente no habría escuchado tantas canciones suyas como ahora. Y especialmente hay una que se me ha quedado grabadísima: De lejitos. Porque recuerdo perfectamente cómo se te pegaba y me la cantabas un montón durante las llamadas. Y cómo olvidarme de Qué rico chingamos, de Rauw Alejandro, que por lo que sea fue tu Top 1 del wrapped... JAJAJAJA. Al final me has descubierto música nueva, que aunque ya conocía, me hiciste escucharlas hasta el punto de engancharme y que ahora, en cuanto empiezan a sonar, hacen que me acuerde de ti automáticamente. 😭Quiero contarte un secreto... Y es que, tengo una lista de Jay Wheeler en mi spotify que me hice para ponerme de vez en cuando para poder aprenderme las canciones del artista que tanto te gusta y aprender mas de la música que te gusta. Al igual que otras... Por cierto, que es Fondo Flamenco? MIMIMIM 😝"},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia15/5.gif"},
+      { src: "assets/images/Dia15/6.jpeg"}
+    ]},
+    { type: "text", message: "Y obviamente SAO. Sobre todo Kirito y Asuna, porque no solamente son dos personajes que nos gustan, sino que también son un nuestros representantes oficiales JSKDJAKJ. Tenemos nuestras fotitos match, y cada vez que veo algo de ellos me acuerdo de nosotros dos. No sé, me hace ilusión pensar que tenemos a nuestra propia parejita de anime que nos representa 👉👈"},
+    { type: "gallery", images: [
+      { src: "assets/images/Dia15/7.jpeg"},
+      { src: "assets/images/Dia15/8.jpeg"}
+    ]},
+    { type: "text", message: "One Piece tampoco podía faltar, especialmente por las cartitas. Porque sé lo mucho que te gusta coleccionarlas, abrir sobres y descubrir qué te ha tocado. Y precisamente por eso quise hacerte aquel jueguito de abrir cartas de One Piece, para que pudieras tener una pequeña cosita relacionada con algo que te encanta y sin tener que gastar dinero.... Así que cada vez que veo cartas, sobres o alguna colección de One Piece, y sobre todo Bonney, inevitablemente me acuerdo de ti y de tu emoción por conseguir esas cartitas que tanto te gustan ❤️"},
+    { type: "image", src: "assets/images/Dia15/9.jpeg"},
+    { type: "text", message: "Y bueno, hay algo que me pasa bastante y es que cuando veo algún anime, alguna escena romántica o incluso alguna parejita por ahí, muchas veces me acuerdo de ti. Y pienso: ''Jolín, qué bonito, nosotros podríamos ser así'' JAJAJAJA. Me pasa especialmente cuando veo a dos personajes haciendo alguna tontería juntos o disfrutando de algo tan sencillo como estar el uno con el otro. Y no sé, me hace imaginar cómo seríamos nosotros cuando podamos hacer todas esas cositas en persona 😳"},
+    { type: "image", src: "assets/images/Dia15/10.jpeg"},
+    { type: "text", message: "Y hay un montón más de cosas que me recuerdan a ti, algunas que seguramente aún no habré descubierto todavía. Pero creo que precisamente eso es lo bonito, que poco a poco has ido formando parte de tantas cosas que ahora es inevitable encontrarte en pequeños detalles de mi día a día. "},
+    { type: "text", message: "Al final mi vida, no necesito estar hablando contigo en ese mismo instante para acordarme de ti. A veces basta con escuchar una canción, ver un personaje, encontrar alguna cosita que sé que te gustaría o simplemente cruzarme con algo bonito y automáticamente apareces en mi cabeza. Aunque a quien quiero engañar, pienso en ti en todo momento, cuando estás en el trabajo te echo de menos, pienso en ti, me pregunto que tal irá tu día, cuando sales que tal lo estarás pasando, si comes. Estoy siempre pensando en ti aunque no lo creas..."},
+    { type: "image", src: "assets/images/Dia15/11.gif"},
+    { type: "text", extra: "Te amo muchísimo, mi niña (siempre quise decirlo a ver que tal, nu se si te gustará si no te gusta me lo dices cielo) eres lo más bonito que tengo, y espero que poco a poco podamos convertir muchas de estas cosas que ahora nos recuerdan el uno al otro en recuerdos que hayamos vivido juntitos de verdad ❤️❤️"},
+    { type: "audio", src: "assets/audio/dia15.mp3", audioVolume: 0.2}
+  ] },
   { day: 16, type: "text", title: "Día 16", message: "Texto del día 16." },
   { day: 17, type: "text", title: "Día 17", message: "Texto del día 17." },
   { day: 18, type: "text", title: "Día 18", message: "Texto del día 18." },

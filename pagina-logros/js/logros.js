@@ -5,6 +5,9 @@
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x !== undefined) e.textContent = x; return e; };
   let n = 0;
 
+  //PARA SAO
+  if (/[?&]embed/.test(location.search)) document.documentElement.classList.add("embed");
+
   function card(kind, it) {
     const li = el("li", "card " + kind + " reveal"); li.style.setProperty("--i", n++ % 8);
     const ic = el("div", "ic"); ic.setAttribute("aria-hidden", "true");

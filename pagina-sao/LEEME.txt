@@ -1,0 +1,7 @@
+DÓNDE PONER LAS COSAS (pagina-sao/)
+- Fotos de las 4 piezas de equipo: img/equipo/equipo1.png ... equipo4.png (o cambia el nombre en data/equipo.js)
+- Sonido de LINK START: audio/link-start.mp3 (o cambia la ruta en data/jugador.js)
+- Imágenes del inventario (opcional): img/inventario/ y "imagen:" en data/inventario.js
+- Datos: data/jugador.js, equipo.js, titulos.js, inventario.js. Los logros se editan en ../pagina-logros/js/logros-data.js
+- Música de fondo en Aincrad (en bucle): audio/aincrad.mp3 (o cambia la ruta en data/jugador.js: musicaFondo y volumenMusica)
+- Sonidos del menú (abrir, click, cerrar): audio/menu-abrir.mp3, menu-click.mp3, menu-cerrar.mp3 (rutas en data/jugador.js, línea sonidos)

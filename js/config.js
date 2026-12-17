@@ -393,7 +393,11 @@ Advent.DAYS = [
       { type: "text", extra: "MUAK MUAK MUAK TE LOVE YOUUUUU <3333333"},
       { type: "audio", src: "assets/audio/dia17.mp3", audioVolume: 0.1}
   ] },
-  { day: 18, type: "text", title: "Día 18", message: "Texto del día 18." },
+  { day: 18, type: "custom", title: "Bienvenida al Juego...", blocks: [
+    { type: "text", message: "Holiii cielooo, bienvenida al dia 18, hoy lo hice un poquito especial también y espero que te guste. Ya me dices cuando lo veas si te gustó o no, se honesta mimimi. PD. Puedes hacer click en todos los objetos, y antes de entrar, no le des a saltar 🤨 y cuando estés ya dentro del todo, mira abajo que te dice lo que hacer en parpadeo, tendrás que deslizar hacia abajo. Suerteee <3 Ah y asegurate de tener sonido para escucharlo jiji" },
+    { type: "text", extra: "TE ADORO"},
+    { type: "link", url: "./pagina-sao/index.html", buttonText: "LINK START", sameTab: true }
+] },
   { day: 19, type: "text", title: "Día 19", message: "Texto del día 19." },
   { day: 20, type: "text", title: "Día 20", message: "Texto del día 20." },
   { day: 21, type: "text", title: "Día 21", message: "Texto del día 21." },

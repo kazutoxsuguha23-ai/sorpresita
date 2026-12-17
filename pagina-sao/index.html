@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sword Art Online</title><link rel="stylesheet" href="css/sao.css"></head>
+<body>
+<div id="intro" class="screen"><div class="grid-bg"></div><div class="box">
+  <p class="sys">NERvGear SYSTEM</p><h1 class="logo">Sword Art <b>Online</b></h1>
+  <button id="link" class="linkstart" type="button">LINK START</button><p class="hint">Pulsa para comenzar</p></div></div>
+<div id="warp" hidden>
+  <div class="veil"></div><div class="bl"></div><div class="burst"></div><div class="dot"></div><div class="pair"><i></i><i></i></div>
+  <div class="rings"><div class="ring r1"><b>OK</b></div><div class="ring r2"><b>OK</b></div><span id="sense" class="sense"></span></div>
+  <div class="greens"><i></i><i></i><i></i><i></i><i></i></div><div class="lang">Language</div>
+  <div class="login"><h3>Log in_::</h3><label>:account</label><p id="acc"></p><label>:password</label><p id="pw"></p></div>
+  <div class="reg"><h3>キャラクター登録</h3><p>βテスト時に登録したデータが<br>残っていますが、使用しますか？</p><p class="nm" id="regname"></p><div class="yn"><span id="yes">YES</span><span>NO</span></div></div>
+  <div class="dim"></div><div class="welcome">Welcome to<br>Sword Art Online !</div><div class="bray"></div>
+  <button id="skip" type="button">Saltar ›</button>
+</div><div id="flash"></div>
+<div id="aincrad" hidden>
+  <div id="bg"></div>
+  <div id="hud"><div class="hn"><b id="h-name"></b><span id="h-lv"></span></div><div class="hp"><i id="h-hp"></i></div>
+    <div class="hm"><span id="h-hpt"></span><span id="h-uid"></span></div><div class="conn">● <span id="h-st"></span></div></div>
+  <button id="mute" class="orb" type="button" aria-label="Silenciar o activar música">♪</button>
+  <button id="open" class="orb" type="button" aria-label="Abrir menú">☰</button>
+  <p class="swipe">▼ Desliza hacia abajo para abrir el menú</p>
+</div>
+<div id="veil"></div>
+<nav id="menu" aria-label="Menú SAO"></nav>
+<div id="tabs" role="menu"></div>
+<section id="panel" aria-live="polite"><header><h2 id="ptitle"></h2><div><button id="back" type="button">‹ MENÚ</button><button id="exit" type="button">✕ ESCENA</button></div></header><div id="pbody" class="pbody"></div></section>
+<div id="info"><div id="info-card" class="card" role="dialog" aria-modal="true"></div></div>
+<script src="data/jugador.js"></script><script src="data/equipo.js"></script><script src="data/titulos.js"></script><script src="data/inventario.js"></script>
+<script src="js/intro.js"></script><script src="js/escena.js"></script><script src="js/paneles.js"></script><script src="js/menu.js"></script>
+</body></html>

@@ -41,7 +41,8 @@
       if (auto) a.play().catch(() => { /* el navegador lo bloqueó: queda el botón de play */ });
       return w; },
     link(b) { const w = el("div"); if (b.message) w.append(el("p", "msg", b.message));
-      const a = el("a", "btn", b.buttonText || "Abrir enlace"); a.href = safeUrl(b.url); a.target = "_blank"; a.rel = "noopener noreferrer"; w.append(a); return w; }
+      const a = el("a", "btn", b.buttonText || "Abrir enlace"); a.href = safeUrl(b.url); if (!b.sameTab) { a.target = "_blank"; a.rel = "noopener noreferrer"; }   // sameTab:true = misma pestaña
+      w.append(a); return w; }
   };
 
   /** Rellena `container` con el contenido del día. */

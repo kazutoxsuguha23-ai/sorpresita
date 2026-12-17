@@ -1,0 +1,1 @@
+Pon aquí las fotos pequeñas de los logros (ej. logro1.jpg) y escribe su ruta en js/logros-data.js: foto: "fotos/logro1.jpg"

@@ -387,7 +387,12 @@ Advent.DAYS = [
     { type: "image", src: "assets/images/Dia16/6.gif"},
     { type: "audio", src: "assets/audio/dia16.mp3", audioVolume: 0.2}
   ] },
-  { day: 17, type: "text", title: "Día 17", message: "Texto del día 17." },
+  { day: 17, type: "custom", title: "Día especial...", blocks: [
+      { type: "text", message: "Holiii mi vida, ya estamos a día 17, cada vez queda menos para que esto se acabe... Pero no te preocupes que si te piensas que no te haré más de estas tonterías estás muy equivocada... Bueno, pues hoy día 17 hice algo un poquito especial, hice nuestros pequeñitos logros... Cuando pulses el botón te llevará a una página donde podrás ver nuestros logros y lo que todavía nos queda... Así que, espero que te guste aunque sea un poquito y nos vemos mañana con más... Te amo mi niña hermosa, preciosa, bellísima ❤️" },   // INSERTAR AQUÍ EL TEXTO DEL DÍA 17
+      { type: "link", url: "./pagina-logros/index.html", buttonText: "Ver nuestros logros", sameTab: true },// abre la carpeta pagina-logros/
+      { type: "text", extra: "MUAK MUAK MUAK TE LOVE YOUUUUU <3333333"},
+      { type: "audio", src: "assets/audio/dia17.mp3", audioVolume: 0.1}
+  ] },
   { day: 18, type: "text", title: "Día 18", message: "Texto del día 18." },
   { day: 19, type: "text", title: "Día 19", message: "Texto del día 19." },
   { day: 20, type: "text", title: "Día 20", message: "Texto del día 20." },

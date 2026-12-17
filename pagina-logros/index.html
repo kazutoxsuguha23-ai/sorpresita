@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuestros logros</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i><div id="sparks"></div></div>
+<main class="wrap">
+  <a id="back" class="back" href="../index.html">← Volver al calendario</a>
+  <header class="hero">
+    <h1 id="title">Nuestros logros</h1><p id="subtitle"></p>
+    <div class="stats">
+      <!--PARA QUE CUENTE LOS LOGROS TOTALES-->
+      <!--<p class="count"><b id="num">0</b> / <span id="total">0</span> logros conseguidos</p>-->
+      <!--PARA QUE SALGA EN ???-->
+      <p class="count"><b id="num">0</b> de <span id="total">???</span> logros conseguidos</p>
+      <div class="bar" role="progressbar" aria-label="Progreso de logros" aria-valuemin="0" aria-valuemax="100"><div id="fill" class="fill"></div></div>
+    </div>
+  </header>
+  <section id="s-ok" aria-labelledby="h-ok"><h2 id="h-ok" class="sec">✨ Desbloqueados</h2><ul id="l-ok" class="grid"></ul></section>
+  <section id="s-lock" aria-labelledby="h-lock"><h2 id="h-lock" class="sec">🔒 Bloqueados</h2><ul id="l-lock" class="grid"></ul></section>
+  <section id="s-secret" aria-labelledby="h-secret"><h2 id="h-secret" class="sec">❔ Secretos</h2><ul id="l-secret" class="grid"></ul></section>
+</main>
+<button id="music" class="music" type="button" aria-pressed="true" aria-label="Silenciar o activar música" hidden>♪</button>
+<script src="js/logros-data.js"></script>
+<script src="js/logros.js"></script>
+</body>
+</html>

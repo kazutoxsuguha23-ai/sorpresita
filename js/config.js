@@ -23,7 +23,7 @@ Advent.CONFIG = {
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
-  testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
+  testMode: true,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
   testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
@@ -403,7 +403,16 @@ Advent.DAYS = [
     { type: "text", message: "Espero que te guste cielo, te quiero tres mil <3333"},
     { type: "link", url: "./bollycao-arcade/index.html", buttonText: "¡QUE COMIENCEN LOS JUEGOS!", sameTab: true }
   ] },
-  { day: 20, type: "text", title: "Día 20", message: "Texto del día 20." },
+  { day: 20, type: "custom", title: "👉UwU👈", blocks: [
+    { type: "text", message: "Holiwi, mi niña bonitaaa 😝❤️ Creo que durante todos estos días te he hablado muchísimo de mí, de lo que siento por ti, de las cositas que me gustan de ti y de todas las cosas que me gustaría vivir contigo JAJAJAJA. Así que hoy quería hacer algo un poquito diferente."},
+    { type: "text", message: "Esta vez me gustaría que este día sea un rinconcito para ti. Un lugar donde puedas dejarme cualquier cosita que te apetezca compartir conmigo, algún pensamiento, algo que tengas guardado, una preocupación, una ilusión, algo que nunca me hayas contado o simplemente una tontería que se te haya pasado por la cabeza."},
+    { type: "text", message: "No tienes que escribir nada especial, ni perfecto, ni pensar que tienes que escribir algo importante. Puedes escribir lo que quieras, cuando quieras y como quieras. Y, obviamente tampoco hace falta escribir nada si no te apetece, esto va a estar aqui siempre, así que sientete libre. Si hay algo lo podré leer el día 25 (lo que tu pongas lo puedes leer cuando quieras, yo no jskdjskdj) y quien sabe... tal vez tu también tengas algo... aún quedan 5 días para navidad...."},
+    { type: "text", message: "Vas a poder crear tu propio arbolito y, cada vez que quieras dejarme algo, aparecerá un regalito nuevo entre sus ramas. Porque cada cosita que quieras compartir conmigo, por pequeña que sea, merece tener su propio huequito (frase de bobo si lo se aksjdakjsd)"},
+    { type: "text", message: "Así que espero que te guste esta pequeña tontería que he preparado para ti. Cuida mucho de nuestro arbolito, ¿vale? Que poquito a poco puede llenarse de muchas cositas tuyas. 🥺❤️"},
+    { type: "text", message: "PD: Holiii este texto lo acabo de editar hoy día que has subido el arbolito a insta, para decir que esto lo hice antes de todo jsjd perdón si repetí la idea, pero bueno al menos este lo hice yo a mano T_T. Espero que te guste cielo...."},
+    { type: "text", extra: "Te amo muchísimo mi vida 🥺🥺🥺"},
+    { type: "link", url: "./nuestro-arbol/index.html", buttonText: "A POR EL ARBOLITOOO 🍁", sameTab: true}
+  ] },
   { day: 21, type: "text", title: "Día 21", message: "Texto del día 21." },
   { day: 22, type: "text", title: "Día 22", message: "Texto del día 22." },
   { day: 23, type: "text", title: "Día 23", message: "Texto del día 23." },

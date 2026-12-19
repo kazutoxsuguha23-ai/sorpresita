@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Arbolito de los Deseos</title><link rel="stylesheet" href="css/styles.css"></head><body>
+<div id="stage">
+<section id="welcome" class="screen on"><h1 data-t="title"></h1><p data-t="welcome"></p><button id="start" class="btn" data-t="start"></button></section>
+<section id="custom" class="screen"><aside id="panel"><h2 data-t="custom"></h2><div id="tabs"></div><div id="opts"></div><button id="save" class="btn" data-t="save"></button></aside><div id="prev"><canvas id="cvC"></canvas></div></section>
+<section id="main" class="screen"><canvas id="cvM"></canvas><div id="top"><a href="../index.html" class="btn ghost">VOLVER AL CALENDARIO</a><button id="change" class="btn ghost" data-t="change"></button></div><div id="wishw"><button id="wish" class="btn" data-t="wish"></button></div></section>
+</div>
+<div id="wishModal" class="modal"><div class="card"><input id="wTitle" data-p="titlePh"><textarea id="wText" data-p="textPh" rows="8"></textarea><p id="wErr"></p><div class="row"><button id="send" class="btn" data-t="send"></button><button class="btn ghost dark" data-close data-t="cancel"></button></div></div></div>
+<div id="giftModal" class="modal"><div class="card"><h3 id="gTitle"></h3><p id="gText"></p><small id="gDate"></small><div class="row"><button class="btn" data-close data-t="close"></button></div></div></div>
+<div id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="js/supabase-config.js"></script><script src="js/config.js"></script><script src="js/storage.js"></script><script src="js/tree.js"></script><script src="js/gifts.js"></script><script src="js/app.js"></script>
+</body></html>

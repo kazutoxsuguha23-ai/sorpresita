@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Mensajes · Nuestro árbol</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,sans-serif;background:#1d1040;color:#fff;min-height:100vh;padding:20px}
+.w{max-width:720px;margin:0 auto}h1{font-size:22px;margin:0 0 14px}
+.card{background:rgba(255,255,255,.1);border-radius:14px;padding:16px;margin:0 0 12px}
+input,button{font:inherit;padding:10px 12px;border-radius:10px;border:0;margin:4px 0}input{width:100%}
+button{background:#ff8fc7;color:#2a1a5c;font-weight:600;cursor:pointer}button.g{background:rgba(255,255,255,.18);color:#fff}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.bar button{margin:0}
+small{opacity:.7}h3{margin:0 0 4px}p{white-space:pre-wrap;margin:6px 0;overflow-wrap:anywhere}#err{color:#ffb3b3}[hidden]{display:none}
+</style></head><body><div class="w">
+<h1>🌳 Mensajes del árbol</h1>
+<form id="login" class="card"><input id="em" type="email" placeholder="Tu correo" autocomplete="username" required><input id="pw" type="password" placeholder="Contraseña" autocomplete="current-password" required><button>Entrar</button></form>
+<div id="app" hidden><div class="bar"><button class="g" id="ord"></button><button class="g" id="ref">Actualizar</button><button class="g" id="out">Salir</button></div><div id="list"></div></div>
+<p id="err"></p></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script><script src="js/supabase-config.js"></script>
+<script>
+const $=id=>document.getElementById(id),C=window.SUPABASE_CONFIG||{};
+if(!C.url||!C.key){$('login').hidden=true;$('err').textContent='Falta configurar js/supabase-config.js.'}
+else{
+/* storageKey propio: no mezcla tu sesión con la sesión anónima de ella si usáis el mismo navegador */
+const sb=supabase.createClient(C.url,C.key,{auth:{storageKey:'sb-arbol-admin',persistSession:true,autoRefreshToken:true}});
+let asc=false,rows=[],ch=null;
+const fmt=d=>new Date(d).toLocaleString('es-ES',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'});
+function draw(){
+ $('ord').textContent=asc?'Orden: más antiguos primero':'Orden: más recientes primero';
+ const l=$('list');l.textContent='';
+ if(!rows.length){const c=document.createElement('div');c.className='card';c.textContent='Todavía no hay mensajes.';l.append(c);return}
+ [...rows].sort((a,b)=>asc?a.created_at.localeCompare(b.created_at):b.created_at.localeCompare(a.created_at)).forEach(m=>{
+  const c=document.createElement('div');c.className='card';
+  if(m.title){const h=document.createElement('h3');h.textContent=m.title;c.append(h)}
+  const p=document.createElement('p');p.textContent=m.text;const s=document.createElement('small');s.textContent=fmt(m.created_at);c.append(p,s);l.append(c)})}
+async function load(){
+ const {data,error}=await sb.from('messages').select('id,title,text,created_at').order('created_at');
+ if(error){$('err').textContent='Error: '+error.message;return}
+ $('err').textContent='';rows=data;draw()}
+async function enter(){
+ const {data:{session}}=await sb.auth.getSession();if(!session)return;
+ const {data:a}=await sb.from('admins').select('user_id').maybeSingle();
+ if(!a){$('err').textContent='Esta cuenta no tiene permisos de administrador (falta ejecutar 2-hacerme-admin.sql).';await sb.auth.signOut();return}
+ $('login').hidden=true;$('app').hidden=false;await load();
+ if(!ch)ch=sb.channel('admin-feed').on('postgres_changes',{event:'*',schema:'public',table:'messages'},load).subscribe();
+ setInterval(()=>{if(!document.hidden)load()},30000)}
+$('login').onsubmit=async e=>{e.preventDefault();$('err').textContent='';
+ const {error}=await sb.auth.signInWithPassword({email:$('em').value.trim(),password:$('pw').value});
+ if(error){$('err').textContent='No se pudo entrar: '+error.message;return}enter()};
+$('ord').onclick=()=>{asc=!asc;draw()};$('ref').onclick=load;
+$('out').onclick=async()=>{await sb.auth.signOut();location.reload()};
+enter();
+}
+</script></body></html>

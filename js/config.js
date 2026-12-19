@@ -398,7 +398,11 @@ Advent.DAYS = [
     { type: "text", extra: "TE ADORO"},
     { type: "link", url: "./pagina-sao/index.html", buttonText: "LINK START", sameTab: true }
 ] },
-  { day: 19, type: "text", title: "Día 19", message: "Texto del día 19." },
+  { day: 19, type: "custom", title: "Los Bollycao Games ^^", blocks: [
+    { type: "text", message: "JELOUDA MI AMOOOR, welcome to the Dia 19 del calendarioooo. Estos días me dio por currarmelo un poco mas ya que imagino que estarás cansada de leer textacos y que me repita tanto, asi que hoy, te hice unos jueguitos. Los jueguitos te darán monedas que podras gastar para tirar de gachapon y conseguir Vales 😱"},
+    { type: "text", message: "Espero que te guste cielo, te quiero tres mil <3333"},
+    { type: "link", url: "./bollycao-arcade/index.html", buttonText: "¡QUE COMIENCEN LOS JUEGOS!", sameTab: true }
+  ] },
   { day: 20, type: "text", title: "Día 20", message: "Texto del día 20." },
   { day: 21, type: "text", title: "Día 21", message: "Texto del día 21." },
   { day: 22, type: "text", title: "Día 22", message: "Texto del día 22." },

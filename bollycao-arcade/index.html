@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bollycao Arcade</title><link rel="stylesheet" href="css/estilos.css">
+</head><body>
+
+<!-- INICIO -->
+<section id="inicio" class="pantalla activa">
+  <h1 class="titulo-neon">BOLLYCAO<br>ARCADE</h1>
+  <button id="btnEmpezar" class="btn grande">Pulsa para empezar</button>
+</section>
+
+<!-- SALA RECREATIVA (textos de las máquinas: edítalos aquí) -->
+<section id="sala" class="pantalla">
+  <header class="barra">
+    <div class="izq">
+    <div class="moneda-box"><img src="images/moneda.png" alt="Monedas" class="ico-moneda"> <span class="monedas">0</span></div>
+    <a class="btn" href="../index.html">VOLVER AL CALENDARIO</a>
+    </div>
+    <h2 class="titulo-neon peq">SALA RECREATIVA</h2>
+    <div class="barra-btns">
+      <button class="btn" data-ir="gacha">🎁 Gachapon</button>
+      <button class="btn" data-ir="coleccion">🎟️ Colección</button>
+    </div>
+  </header>
+  <div class="maquinas">
+    <article class="maquina" data-ir="run" tabindex="0" role="button">
+      <div class="cabecera-maq">Kuromi Run</div>
+      <div class="visor"><span class="emoji">😈</span><img src="images/maquina-run.jpg" alt="Kuromi" onerror="this.style.display='none'"></div>
+      <h3>Kuromi Run</h3>
+      <p>Corre con Kuromi y salta los obstáculos. ¡Cuanto más lejos llegues, más puntos y monedas! Cada 100 puntos una moneda</p>
+      <div class="mandos"><i></i><b></b><b></b></div>
+    </article>
+    <article class="maquina quiz" data-ir="quiz" tabindex="0" role="button">
+      <div class="cabecera-maq">Tu Bollycao Quiz</div>
+      <div class="visor"><span class="emoji">💡</span><img src="images/maquina-quiz.jpg" alt="Bollycao" onerror="this.style.display='none'"></div>
+      <h3>¿Acertarás todas?</h3>
+      <p>Demuestra cuánto sabes de mi, mimimimiii.</p>
+      <div class="mandos"><i></i><b></b><b></b></div>
+    </article>
+  </div>
+</section>
+
+<!-- BOLLYCAO RUN -->
+<section id="run" class="pantalla">
+  <header class="barra">
+    <button class="btn" data-ir="sala">← Sala</button>
+    <div class="marcador">Puntos: <b id="runPunt">0</b> &nbsp; Récord: <b id="runRec">0</b></div>
+    <div class="moneda-box"><img src="images/moneda.png" alt="Monedas" class="ico-moneda"> <span class="monedas">0</span></div>
+  </header>
+  <div class="caja-juego">
+    <canvas id="runCanvas" width="800" height="300"></canvas>
+    <div id="runAviso" class="aviso oculto"></div>
+    <div id="runFin" class="overlay oculto">
+      <h2 class="titulo-neon peq">¡Has chocado!</h2>
+      <p>Puntos: <b id="runFinPunt">0</b></p>
+      <button id="runOtra" class="btn grande">Volver a jugar</button>
+    </div>
+  </div>
+  <p class="ayuda">ESPACIO, flecha ↑ o toca en cualquier parte de la pantalla para saltar</p>
+</section>
+
+<!-- QUIZ -->
+<section id="quiz" class="pantalla">
+  <header class="barra">
+    <button class="btn" data-ir="sala">← Sala</button>
+    <div class="marcador">Aciertos: <b id="quizPunt">0</b></div>
+    <div class="moneda-box"><img src="images/moneda.png" alt="Monedas" class="ico-moneda"> <span class="monedas">0</span></div>
+  </header>
+  <div class="caja-quiz">
+    <div class="progreso"><div id="quizBarra"></div></div>
+    <p id="quizProg" class="ayuda"></p>
+    <div id="quizJuego">
+      <div id="quizRelojCaja" class="reloj-caja oculto">⏱️ <div class="reloj"><div id="quizReloj"></div></div> <b id="quizTiempo"></b>s</div>
+      <h2 id="quizPregunta"></h2>
+      <div id="quizOpciones"></div>
+      <p id="quizMensaje"></p>
+      <button id="quizSig" class="btn grande oculto">Siguiente</button>
+    </div>
+    <div id="quizFin" class="oculto">
+      <h2 class="titulo-neon peq">Fin de la partida</h2>
+      <p id="quizResultado"></p>
+      <button id="quizOtra" class="btn grande">Jugar otra vez</button>
+    </div>
+  </div>
+</section>
+
+<!-- GACHAPON -->
+<section id="gacha" class="pantalla">
+  <header class="barra">
+    <button class="btn" data-ir="sala">← Sala</button>
+    <h2 class="titulo-neon peq">GACHAPON</h2>
+    <div class="moneda-box"><img src="images/moneda.png" alt="Monedas" class="ico-moneda"> <span class="monedas">0</span></div>
+  </header>
+  <div class="gacha-zona">
+    <div id="gacha3d"></div>
+    <button id="gachaBtn" class="btn grande">Tirar (1 <img src="images/moneda.png" alt="moneda" class="ico-moneda">)</button>
+    <p id="gachaMsg" class="ayuda"></p>
+  </div>
+  <div id="premio" class="modal oculto">
+    <div class="premio-caja">
+      <div class="capsula-grande"><div class="mitad arriba"></div><div class="mitad abajo"></div></div>
+      <div id="premioTicket" class="ticket"></div>
+      <button id="premioCerrar" class="btn">¡Genial!</button>
+    </div>
+  </div>
+</section>
+
+<!-- COLECCIÓN -->
+<section id="coleccion" class="pantalla">
+  <header class="barra">
+    <button class="btn" data-ir="sala">← Sala</button>
+    <h2 class="titulo-neon peq">COLECCIÓN</h2>
+    <div class="moneda-box"><img src="images/moneda.png" alt="Monedas" class="ico-moneda"> <span class="monedas">0</span></div>
+  </header>
+  <p id="colCont" class="ayuda"></p>
+  <div id="colGrid" class="col-grid"></div>
+  <div id="colDetalle" class="ticket detalle oculto"></div>
+</section>
+
+<script src="config/ajustes.js"></script>
+<script src="config/preguntas.js"></script>
+<script src="config/tickets.js"></script>
+<script src="js/almacen.js"></script>
+<script src="js/run.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/lib/three.min.js"></script>
+<script src="js/gacha3d.js"></script>
+<script src="js/gacha.js"></script>
+<script src="js/app.js"></script>
+</body></html>

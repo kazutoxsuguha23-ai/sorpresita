@@ -413,7 +413,27 @@ Advent.DAYS = [
     { type: "text", extra: "Te amo muchísimo mi vida 🥺🥺🥺"},
     { type: "link", url: "./nuestro-arbol/index.html", buttonText: "A POR EL ARBOLITOOO 🍁", sameTab: true}
   ] },
-  { day: 21, type: "text", title: "Día 21", message: "Texto del día 21." },
+  { day: 21, type: "custom", title: "💞Eres...💞", blocks: [
+    { type: "text", message: "Annyeong nae insaeng 🙄" },
+    { type: "text", message: "Hoy quería hacer algo un poquito diferente, porque creo que tal vez no te he dicho como tal. Y es que, desde que llegaste a mi vida, poco a poco te has ido convirtiendo en mi persona favorita. Mi persona favorita para compartir cosas, para hacer el tonto, para jugar, para hablar de cualquier estupidez y, en general, para muchísimas cosas más JASKDJAKDJ." },
+    { type: "image", src: "assets/images/Dia21/1.gif"},
+    { type: "text", message: "Y la verdad que resulta que ahora hay un montón de cosas que, cuando pienso en hacerlas, automáticamente pienso en ti. Así que hoy quería hacerte una pequeña lista de algunas de ellas, porque sí, señorita, te has ganado el puesto. 😌" },
+    { type: "text", message: "Mi persona favorita para jugar y arrasar en la bot, o simplemente perder ARAMs porque parece que ganar ahí no es lo nuestro 😔; mi persona favorita para ver animes y pelis, porque quiero ver contigo tus animes favoritos y compartir contigo los míos 👉👈 Porque cada vez que veo alguno pienso que me gustaría poder enseñártelo y verlo a tu lado; mi persona favorita para hablar durante horas sin hacer nada más, incluso cuando no tenemos absolutamente nada que contar 🥰; mi persona favorita para ver TikToks y reírnos con todas las tonterías que nos salen, la Ruth, la Maeb y demás BAJSDBJ 🤣; mi persona favorita para compartir gustos y canciones, porque nunca esperé encontrar a alguien a quien también le gustasen Piter-G, Porta, Paulo Londra y tantas otras cosas que me gustan a mí; mi persona favorita para hacerme sonreír incluso cuando no estoy en mi mejor día, porque es hablar contigo y se me pasa todo ; mi persona favorita para molestar, porque sí, en eso tengo un talento especial MIMIMIMI; y, por último, mi persona favorita porque eres simplemente tú. Porque no necesito que hagamos nada especial para disfrutar de tenerte ahí conmigo. 🥺❤️" },
+    { type: "gallery", images: [
+      { src: "assets/images/Dia21/2.png"},
+      { src: "assets/images/Dia21/3.png"},
+      { src: "assets/images/Dia21/4.jpg"},
+      { src: "assets/images/Dia21/5.jpg"},
+      { src: "assets/images/Dia21/6.jpg"},
+      { src: "assets/images/Dia21/7.jpg", caption: "NO ME PUEDES DECIR QUE NO SON IGUALES AKSJDKAJSDK"},
+      { src: "assets/images/Dia21/8.jpg"}
+    ]},
+    { type: "text", message: "Y bueno, podría seguir haciendo una lista interminable, pero tampoco quiero aquí hacer la del ticket de la compra de la Maeb del chein o primor no recuerdo 🤨 AJSKDJAK." },
+    { type: "text", message: "Solo quería recordarte que, entre tantísimas personas que hay en el mundo, tú te has convertido en esa persona con la que me apetece compartir todas estas pequeñas cosas. Y ojalá podamos ir añadiendo muchísimas más a esta lista con el tiempo." },
+    { type: "text", extra: "Te amo muchísimo, mi personita favorita 🥺❤️" },
+    { type: "image", src: "assets/images/Dia21/9.gif"},
+    { type: "audio", src: "assets/audio/dia21.mp3", audioVolume: 0.2}
+  ] },
   { day: 22, type: "text", title: "Día 22", message: "Texto del día 22." },
   { day: 23, type: "text", title: "Día 23", message: "Texto del día 23." },
   { day: 24, type: "text", title: "Nochebuena", message: "Texto del día 24." },

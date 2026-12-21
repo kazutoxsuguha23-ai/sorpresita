@@ -23,7 +23,7 @@ Advent.CONFIG = {
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
-  testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
+  testMode: true,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
   testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
@@ -434,7 +434,21 @@ Advent.DAYS = [
     { type: "image", src: "assets/images/Dia21/9.gif"},
     { type: "audio", src: "assets/audio/dia21.mp3", audioVolume: 0.2}
   ] },
-  { day: 22, type: "text", title: "Día 22", message: "Texto del día 22." },
+  { day: 22, type: "custom", title: "¡SE ME HACE EL CHICHI PESICOLA! 💦", blocks: [
+    { type: "text", message: "Merhaba hayatım ❤️"},
+    { type: "text", message: "Hoy vengo a presentarte a alguien que posiblemente pueda cambiar tu forma de ver el futuro... o al menos eso me ha dicho AKSJDKJ." },
+    { type: "text", message: "Después de una larga investigación, he conseguido contactar con una de las pitonisas más prestigiosas del universo. Una mujer con unas capacidades extraordinarias, capaz de ver cosas que todavía no han sucedido y revelar acontecimientos que están escritos en nuestro destino." },
+    { type: "text", message: "Su nombre es... **LA PITONISA REYNOLDS** 🔮✨" },
+    { type: "image", src: "assets/images/Dia22/1.jpg"},
+    { type: "text", message: "Me ha comentado que tiene muchísimas cosas que contarnos sobre el futuro. Algunas pueden ser bastante bonitas, otras un poquito inesperadas y alguna que otra puede que sea una tontería, pero bueno, habrá que confiar en sus poderes ¿no? 🤨" },
+    { type: "text", message: "Así que espero que te guste cielo esta tontería y disfrutes de la mejor sesión pitonisista jamás vista." },
+    { type: "text", message: "Eso sí, espero que sus predicciones se cumplan... porque hay algunas, por no decir todas, que tengo muchísimas ganas de vivir contigo, porque quiero que sólo sea contigo mi amor 🥺❤️" },
+    { type: "text", message: "¿Preparada para conocer que futuro te espera mi señorita?" },
+    { type: "text", message: "Que comience la sesión... 🔮" },
+    { type: "text", message: "PD: Hay un total de unos 27 que salen aleatoriamente, ¿serás capaz de verlos todos? 🧐"},
+    { type: "text", extra: "TE QUIERO UN MONTONAZO CIELO NO LO SABES TU BIEN... 🥺"},
+    { type: "link", url: "./pitonisa-reynolds/index.html", buttonText: "AVANTI 🔮", sameTab: true}
+  ] },
   { day: 23, type: "text", title: "Día 23", message: "Texto del día 23." },
   { day: 24, type: "text", title: "Nochebuena", message: "Texto del día 24." },
   // DÍA 25: la ventana grande del centro

@@ -1,0 +1,18 @@
+LA PITONISA REYNOLDS - GUÍA RÁPIDA
+
+1. Abrir: descomprime el zip y haz doble clic en index.html.
+2. Música: copia tu MP3 en assets/audio/ con el nombre musica.mp3
+   (o usa otro nombre y cámbialo en rutaMusica, dentro de js/config.js).
+3. Volumen: en js/config.js cambia volumenMusica (0 a 1). Ejemplo: 0.2
+   En iPhone y iPad el volumen lo controlan los botones del aparato.
+4. Música sí/no: musicaActivada: true o false.
+   Sonido al tocar la bola: sonidosActivados: true o false.
+5. Predicciones: en js/config.js, lista "predicciones".
+6. Añadir una: escribe una línea nueva entre comillas y con coma final:
+   "Iremos juntos a ver el mar.",
+
+7. Botón "Volver al calendario": abre ../index.html. Para eso, la carpeta
+   pitonisa-reynolds debe estar DENTRO de la carpeta de tu calendario.
+
+Después de cambiar algo, guarda y recarga la página.
+Si la frase lleva comillas dobles dentro, usa comillas simples dentro.

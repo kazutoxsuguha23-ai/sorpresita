@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12082b">
+  <title>La Pitonisa Reynolds</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔮</text></svg>">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cormorant+Garamond:ital,wght@0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a id="volver" href="../index.html"><span aria-hidden="true">←</span> <span id="volverTexto">Volver al calendario</span></a>
+  <canvas id="particulas" aria-hidden="true"></canvas>
+
+  <section id="bienvenida" class="pantalla activa">
+    <svg class="astro" viewBox="-100 -100 200 200" aria-hidden="true">
+      <g class="giro">
+        <circle r="96"/><circle r="78" stroke-dasharray="2 6"/><circle r="60"/>
+        <path d="M0-96V-60M0 60V96M-96 0H-60M60 0H96M-68-68L-42-42M42 42L68 68M-68 68L-42 42M42-42L68-68"/>
+        <g class="signos">
+          <text y="-82">♈︎</text><text x="58" y="-54">♋︎</text><text x="82" y="4">♎︎</text><text x="58" y="62">♑︎</text>
+          <text y="90">♌︎</text><text x="-58" y="62">♓︎</text><text x="-82" y="4">♉︎</text><text x="-58" y="-54">♏︎</text>
+        </g>
+      </g>
+      <path class="luna" d="M12-34A36 36 0 1 0 12 34A29 29 0 1 1 12-34Z"/>
+    </svg>
+    <h1 id="titulo"></h1>
+    <p id="subtitulo"></p>
+    <button id="comenzar" type="button"></button>
+  </section>
+
+  <main id="consulta" class="pantalla" inert>
+    <div class="cortina izq" aria-hidden="true"></div>
+    <div class="cortina der" aria-hidden="true"></div>
+    <div class="vela v1" aria-hidden="true"><i></i></div>
+    <div class="vela v2" aria-hidden="true"><i></i></div>
+    <button id="silencio" type="button" aria-label="Silenciar o activar el sonido" aria-pressed="false">🔊</button>
+
+    <h2 id="invitacion"></h2>
+
+    <div class="escena">
+      <svg class="mesa" viewBox="0 0 600 300" aria-hidden="true">
+        <defs>
+          <linearGradient id="tapa" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#32145c"/><stop offset="1" stop-color="#6a2c91"/></linearGradient>
+          <linearGradient id="falda" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a1b73"/><stop offset="1" stop-color="#160a33"/></linearGradient>
+          <radialGradient id="reflejo"><stop stop-color="#b98bff" stop-opacity=".75"/><stop offset="1" stop-color="#b98bff" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="300" cy="284" rx="285" ry="15" fill="#000" opacity=".45"/>
+        <path d="M45 120L18 270Q60 292 102 268Q150 294 201 271Q250 296 300 273Q350 296 399 271Q450 294 498 268Q540 292 582 270L555 120Z" fill="url(#falda)"/>
+        <path d="M105 130L90 265M201 130L196 268M399 130L404 268M495 130L510 265" stroke="#0d0524" stroke-width="9" opacity=".3" fill="none"/>
+        <path d="M18 270Q60 292 102 268Q150 294 201 271Q250 296 300 273Q350 296 399 271Q450 294 498 268Q540 292 582 270" fill="none" stroke="#e8c36a" stroke-width="5" stroke-dasharray="2 4"/>
+        <path d="M110 22H490L555 120H45Z" fill="url(#tapa)" stroke="#e8c36a" stroke-width="3"/>
+        <path d="M124 31H476L532 111H68Z" fill="none" stroke="#e8c36a" stroke-width="1.5" stroke-dasharray="3 7"/>
+        <ellipse cx="300" cy="73" rx="170" ry="44" fill="url(#reflejo)"/>
+        <ellipse cx="300" cy="73" rx="135" ry="34" fill="none" stroke="#e8c36a" opacity=".6"/>
+        <path d="M45 120H555" stroke="#e8c36a" stroke-width="6"/>
+        <g fill="#f3d88f" text-anchor="middle" font-size="32">
+          <text x="300" y="220" font-size="70">☾</text><text x="150" y="185">✦</text><text x="450" y="185">✦</text>
+          <text x="215" y="235" font-size="22">★</text><text x="385" y="235" font-size="22">★</text>
+          <text x="82" y="232">☽︎</text><text x="518" y="232">☼</text>
+          <text x="140" y="78" font-size="20">✶</text><text x="460" y="78" font-size="20">✶</text>
+        </g>
+      </svg>
+
+      <button id="bola" type="button" aria-label="Bola de cristal: pulsa para ver tu futuro">
+        <span class="aura"></span>
+        <span class="esfera">
+          <canvas id="niebla" width="360" height="360"></canvas>
+          <span class="cristal"></span>
+          <span class="brillo"></span>
+          <span class="destello">✦</span>
+        </span>
+        <span class="peana"></span>
+        <span class="onda"></span>
+      </button>
+    </div>
+
+    <div class="revelacion" aria-live="polite"><p id="prediccion"></p></div>
+  </main>
+
+  <div id="portal" aria-hidden="true"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/vendor/three.min.js"></script>
+  <script src="js/escena3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -449,7 +449,34 @@ Advent.DAYS = [
     { type: "text", extra: "TE QUIERO UN MONTONAZO CIELO NO LO SABES TU BIEN... 🥺"},
     { type: "link", url: "./pitonisa-reynolds/index.html", buttonText: "AVANTI 🔮", sameTab: true}
   ] },
-  { day: 23, type: "text", title: "Día 23", message: "Texto del día 23." },
+  { day: 23, type: "custom", title: "Un día normal...", blocks: [
+    { type: "text", message: "Chào cuộc sống của tôi 🙉" },
+
+        { type: "text", message: "Hoy quería hablarte de una cosita que, aunque pueda parecer bastante sencilla, es algo que me hace muchísima ilusión. Y es que, después de tanto tiempo hablando a través de una pantalla, a veces me pongo a pensar en cómo sería un día cualquiera si ahora mismo pudiéramos estar juntos, sin tener que preocuparnos por los kilómetros ni por esperar a que llegue el momento de vernos. Antes de nada agradecer a la IA por las fotos porque yo dibujar no sé 😭😭😭😭" },
+        { type: "text", message: "Así que hoy quería enseñarte un poquito cómo me imagino uno de esos días contigo. No tiene por qué ser un día especial, ni tener ningún plan extraordinario, simplemente uno de esos días normales que podríamos compartir si estuviéramos juntitos ❤️" },
+        { type: "text", message: "Lo primero de todo sería despertarnos juntitos. Me imagino abriendo los ojitos y encontrándote todavía dormidita a mi lado, probablemente toda acurrucadita y hecha una bolita entre las mantas. Y seguramente me quedaría un ratito mirándote, porque jo, qué bonita eres 🥺🥺🥺🥺 Te daría un besito en la frente para darte los buenos días y dejaría que siguieras durmiendo un poquito más si todavía tienes sueño. Aunque probablemente algún día seas tú la que se levante antes que yo y me toque a mí ser el dormilón AKSJDKAJSD." },
+        { type: "image", src: "assets/images/Dia23/1.jpeg" },
+        { type: "text", message: "Si me levantase yo primero, seguramente aprovecharía para prepararte el desayuno, aunque ya sé que no sueles desayunar señorita 😭 Pero Bueno, al menos intentaría hacerte algo para que tengas un poquito de alimento en el cuerpo y puedas afrontar el día con energía." },
+        { type: "image", src: "assets/images/Dia23/2.jpeg" },
+        { type: "text", message: "Si ese día te toca trabajar, antes de que te marches te daría un besito y un abrazo bien fuerte, te desearía una buena jornada y te mandaría con un poquito de cariño extra para que empezases el día con una sonrisa 🥰" },
+        { type: "image", src: "assets/images/Dia23/3.jpeg" },
+        { type: "text", message: "Mientras tanto, yo aprovecharía la mañana para hacer cositas por casa, estudiar o, quién sabe, quizá para entonces también estaría trabajando. Pero, de no ser así, seguramente estaría esperando a que llegase tu descanso, echándote de menos cada segundo 🥺" },
+        { type: "text", message: "Y, por supuesto, intentaría tenerte algo rico preparado para cuando llegases, para que pudieras comer o picar alguna cosita. Porque conociéndote, seguro que habrías comido poquito porque no te gustaba lo que tenías en el trabajo JJAJSJS. Durante ese ratito tal vez aprovecharías para estudiar, dormir un poquitito más si lo necesitas o simplemente quedarte conmigo charlando sobre cómo nos está yendo el día, contándonos cualquier tontería que nos haya pasado." },
+        { type: "text", message: "Después volverías a hacer las horitas que te quedasen y yo aprovecharía para continuar con mis cosas: hacer la compra, preparar la cenita, limpiar un poquito, seguir estudiando... Vamos, todas esas responsabilidades de adulto que seguramente nos tocaría repartirnos. Aunque me la pasaría pensandote mimimimi" },
+        { type: "image", src: "assets/images/Dia23/4.jpeg" },
+        { type: "text", message: "Y cuando por fin terminases tu jornada y volvieses a casa, allí estaría yo esperándote para darte un abracito enorme, porque seguramente estarías reventadita y necesitarías un poquito de cariño. Te dejaría descansar, nos pondríamos cómodos y, después de comer algo, podríamos relajarnos un ratito juntos." },
+        { type: "image", src: "assets/images/Dia23/5.jpeg" },
+        { type: "text", message: "Quizá pondríamos una película, o algún anime, quién sabe. Nos quedaríamos acurrucaditos en el sofá, disfrutando de la compañía del otro, haciendo comentarios de lo que veamos y seguramente molestándonos mutuamente JIJIJI. O tal vez alguno de los dos aprovecharía para estudiar un poquito mientras el otro está a su lado. Que tampoco todos los días tienen que ser de estar haciendo cosas, ¿no? A veces simplemente estar juntitos ya sería suficiente ❤️🩹" },
+        { type: "image", src: "assets/images/Dia23/6.jpeg" },
+        { type: "text", message: "Y ya, cuando llegase el final del día, nos iríamos a la camita, nos daríamos las buenas noches y nos quedaríamos dormiditos abrazados. Aunque seguramente tendríamos un pequeño problema que tendremos que solucionar en algún momento, y es que estoy bastante seguro de que alguno de los dos acabará robándole la manta al otro durante la noche y luego negará absolutamente todo JSJSJSJ (sisoy, puede 🙄)" },
+        { type: "image", src: "assets/images/Dia23/7.jpeg" },
+        { type: "text", message: "Y bueno, podría seguir imaginándome muchísimas más cositas, pero creo que ya te haces una idea de lo que quiero decirte. Al final, puede que todo esto suene bastante normal y que no tenga nada de extraordinario, pero precisamente eso es lo que más ilusión me hace." },
+        { type: "text", message: "Porque no necesito que todos los días sean especiales, ni que tengamos que hacer planes increíbles para disfrutar de estar contigo. Me haría feliz despertarme a tu lado, prepararte algo de comer, esperarte cuando vuelvas del trabajo, compartir las tareas de casa, ver una película abrazaditos o simplemente estar cada uno haciendo sus cositas mientras nos tenemos cerquita." },
+        { type: "text", message: "Son pequeñas cosas que quizá para otras personas sean parte de su rutina, pero que yo tengo muchísimas ganas de poder compartir contigo." },
+        { type: "text", message: "Y ojalá algún día podamos dejar de imaginarlas y convertirlas en nuestra rutina. Porque si hay algo que tengo claro es que, mientras sea contigo, hasta el día más normal y aburrido del mundo puede convertirse en uno de mis días favoritos." },
+        { type: "text", extra: "Te amo muchísimo cielo. Y tengo unas ganas enormes de vivir todos esos días contigo. 🥺❤️❤️❤️❤️❤️❤️❤️❤️❤️" },
+        { type: "audio", src: "assets/audio/dia23.mp3", audioVolume: 0.3}
+  ] },
   { day: 24, type: "text", title: "Nochebuena", message: "Texto del día 24." },
   // DÍA 25: la ventana grande del centro
   { day: 25, type: "text", title: "¡Feliz Navidad!", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 25", extra: "Gracias por abrir todas las ventanas." }

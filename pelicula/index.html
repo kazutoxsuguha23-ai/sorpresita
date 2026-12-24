@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070606">
+  <meta name="robots" content="noindex">
+  <title></title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particulas" aria-hidden="true"></canvas>
+
+    <a id="volver" href="../index.html" aria-label="Volver" style="position:fixed; z-index:9999; top:12px; left:12px; padding:10px 14px; color:#f1e9da; font-size:1.6rem; text-decoration:none;">VOLVER AL CALENDARIO</a>
+
+  <main>
+    <section id="inicio" class="pantalla">
+      <div class="centro">
+        <h1 id="frase"></h1>
+        <button id="comenzar" type="button"></button>
+      </div>
+    </section>
+
+    <section id="historia" class="pantalla" tabindex="-1">
+      <div class="centro"><div id="fragmento" aria-live="polite"></div></div>
+      <p id="pista" aria-hidden="true"></p>
+    </section>
+
+    <section id="creditos" class="pantalla" tabindex="-1">
+      <div id="rollo"></div>
+    </section>
+
+    <section id="final" class="pantalla">
+      <div class="centro">
+        <p id="mensaje"></p>
+        <p id="secundario"></p>
+        <svg id="corazon" viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21C5 15.5 1 11.8 1 7a5.8 5.8 0 0 1 11-2.6A5.8 5.8 0 0 1 23 7c0 4.800-4 8.500-11 14z"/></svg>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

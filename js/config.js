@@ -23,7 +23,7 @@ Advent.CONFIG = {
 
   // --- Fechas ---
   year: 2026,                // Año del calendario
-  testMode: false,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
+  testMode: true,           // ¡DEJAR EN false EN LA VERSIÓN FINAL!
   testDate: "2026-12-25",    // Fecha simulada (AAAA-MM-DD) solo si testMode es true.
                              // En modo pruebas también vale index.html?fecha=2026-12-05
   timeZone: null,            // null = zona del dispositivo. Ej.: "Europe/Madrid"
@@ -491,5 +491,13 @@ Advent.DAYS = [
         { type: "audio", src: "assets/audio/dia24.mp3", audioVolume: 0.3}
   ] },
   // DÍA 25: la ventana grande del centro
-  { day: 25, type: "text", title: "¡Feliz Navidad!", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 25", extra: "Gracias por abrir todas las ventanas." }
+  { day: 25, type: "custom", title: "🎄🎅¡FELIZ NAVIDAAAD!🎅🎄", blocks: [
+    { type: "text", message: "FELIZ NAVIDAD, MI AMOOOOR 🥰🥰" },
+{ type: "text", message: "Y feliz Navidad, Kirito... Bueno, lastimosamente, el día de hoy hemos llegado al final de este calendario. Día 25 ya... Espero que hayas abierto todos los demás días y que te hayan gustado. Espero también que todos estos detallitos, recuerdos, tonterías y sorpresas te hayan sacado muchas sonrisitas durante estos días." },
+{ type: "text", message: "Pero bueno, no quería terminar este calendario sin dedicarte una última cosita, y es que esta vez hice algo «distinto», digamos JASDKJ. Te hice una cartita con todo lo que te quiero decir y todo lo que ha significado para mí conocerte. Bueno, tal vez no todo y me he dejado algo, pero eso te lo diré en su momento..." },
+{ type: "text", message: "Aquí no tendrás que hacer nada si no quieres, las cosas van pasando solas. Solo tienes que darle a comenzar una vez dentro y ya. Y si quieres, también puedes ir haciendo clic para pasar y deslizar hacia arriba o abajo para ir leyendo. Te aviso de que viene un textaco, lo siento..." },
+{ type: "text", message: "Ojalá te guste, mi vida. Te amo. ❤️" },
+    { type: "link", url: "./pelicula/index.html", buttonText: "✨HAZ CLICK AQUI PARA QUE EMPIECE LA FUNCIÓN✨", sameTab: true},
+    { type: "image", src: "assets/images/Dia25/1.jpg"}
+  ] }
 ];

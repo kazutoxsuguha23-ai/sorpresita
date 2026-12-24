@@ -23,7 +23,7 @@ window.CONFIG = {
     retrasoPorPalabra: 160,   // velocidad de aparición (menos = más rápido)
     duracionEntrada: 1200,    // fundido de entrada de cada palabra
     duracionSalida: 700,      // fundido de salida del fragmento
-    esperaAutomatica: 3000,   // ms con el texto completo antes de pasar solo (0 = desactivado)
+    esperaAutomatica: 2000,   // ms con el texto completo antes de pasar solo (0 = desactivado)
     pistaContinuar: "toca para continuar"   // "" para ocultarla
   },
 

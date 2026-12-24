@@ -477,7 +477,19 @@ Advent.DAYS = [
         { type: "text", extra: "Te amo muchísimo cielo. Y tengo unas ganas enormes de vivir todos esos días contigo. 🥺❤️❤️❤️❤️❤️❤️❤️❤️❤️" },
         { type: "audio", src: "assets/audio/dia23.mp3", audioVolume: 0.3}
   ] },
-  { day: 24, type: "text", title: "Nochebuena", message: "Texto del día 24." },
+  { day: 24, type: "custom", title: "🎄Nochebuenaaaaa❤️", blocks: [
+    { type: "text", message: "Holiii mi amoooor 🥰🥰" },
+        { type: "text", message: "Antes de nada, ¡¡¡FELIZ NOCHEBUENAAAA!!! AJSKDAJ. Espero que hoy pases un día y una noche bonita junto a tu familia, tus hermanos, tu papi y tus cuñadas ❤️" },
+        { type: "image", src: "assets/images/Dia24/1.gif"},
+        { type: "text", message: "Y bueno, también quería aprovechar para decirte que, sé que estas fechas ya no las disfrutas tanto y no te hacen especial ilusión por todo lo que me has contado. Y aunque sé que no puedo cambiar eso ni hacer que de repente vuelvas a vivir estas fechas de la misma manera, sí que me apetecía intentar aportar mi pequeño granito de arena para que esta Navidad tuvieses alguna cosita diferente y bonita." },
+        { type: "text", message: "Por eso he querido prepararte todas estas cositas durante estos días, darte pequeños detalles, hacerte reír, sorprenderte de vez en cuando y recordarte lo mucho que te quiero. Y quiero que sepas que todo esto lo he hecho porque me ha nacido hacerlo, porque me hace muchísima ilusión preparar cositas para ti y hacerte detallitos, porque a parte de que te los mereces, porque disfruto un montón imaginando tu carita al verlas. No tienes que devolverme nada ni sentir que tienes que reaccionar de ninguna manera especial. Con saber que he conseguido sacarte alguna sonrisita, ya me doy más que por satisfecho. 🥺" },
+        { type: "image", src: "assets/images/Dia24/2.gif"},
+        { type: "text", message: "Y bueno, espero que, aunque sea un poquito, este calendario y todas las tonterías que te he ido preparando hayan conseguido hacerte estas fechas un poquitín más amenas aunque sea. Porque si hay algo que me gusta es verte sonreír, y si encima puedo ser yo quien consiga sacarte alguna de esas sonrisitas, pues imagínate lo feliz que me haces a mí también mimimii🙄❤️" },
+        { type: "text", message: "Así que eso amor, disfruta mucho de esta noche, come cositas ricas que seguro prepara tu padre, recibe muchos mimitos y, sobre todo, cuídate mucho. Te mando un achuchón y muchísimos besitos, de esos que algún día espero poder darte en persona, y ojalá algún día poder pasar estas fechas juntitos 🥺🥰" },
+        { type: "text", extra: "Feliz Nochebuena, mi vida. Te quiero muchísimo. 🥺❤️🎄" },
+        { type: "image", src: "assets/images/Dia24/3.png"},
+        { type: "audio", src: "assets/audio/dia24.mp3", audioVolume: 0.3}
+  ] },
   // DÍA 25: la ventana grande del centro
   { day: 25, type: "text", title: "¡Feliz Navidad!", message: "// INSERTAR AQUÍ EL TEXTO DEL DÍA 25", extra: "Gracias por abrir todas las ventanas." }
 ];
